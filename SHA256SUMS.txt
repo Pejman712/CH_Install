@@ -1,0 +1,3 @@
+ad7e5b5eb79da1dbc99d29c505c12f04024a85482ea3fbf83239b4d567269c31  ChessHallucinationNoir-2026.12.12.1-Ubuntu-amd64.deb
+cc4c489fd2e10cd46a50347d6d3101dd7fa18c9f8666e26e0dbe526841c38c57  ChessHallucinationNoir-2026.12.12.1-Windows-x64-Setup.exe
+7c68b8b50bde09993a238fe43ccfd3fc82b56034a481b65d3c33cc63b2db7878  INSTALL.txt

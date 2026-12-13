@@ -1,0 +1,50 @@
+CHESS HALLUCINATION NOIR — INSTALL AND PLAY
+Release 2026.12.12.1 · Intel / AMD 64-bit desktop PCs
+
+WINDOWS 10 / 11
+Open ChessHallucinationNoir-2026.12.12.1-Windows-x64-Setup.exe and follow the wizard.
+Choose Play at the end, or launch Chess Hallucination Noir from the Start menu.
+Installation is for your account and does not request administrator access.
+No Godot, Python, Visual C++ redistributable or game-runtime download is needed.
+This build is unsigned, so Windows may display an unknown-publisher warning.
+
+UBUNTU DESKTOP 22.04 OR NEWER
+Open ChessHallucinationNoir-2026.12.12.1-Ubuntu-amd64.deb with your software installer
+and choose Install. Then launch Chess Hallucination Noir from Applications.
+If your desktop opens the file as an archive, open a terminal in its folder and run:
+
+  sudo apt install ./ChessHallucinationNoir-2026.12.12.1-Ubuntu-amd64.deb
+
+No Godot or Python setup is needed. The game runtime and all game content are
+included. The package uses standard Ubuntu desktop libraries; APT handles any
+missing operating-system libraries. No extra software is fetched by the game.
+
+SAVES, UPDATES AND REMOVAL
+Install a newer package over the existing installation to update.
+Your saved games and settings are kept when updating or uninstalling.
+Windows saves: %APPDATA%\ChessHallucinationNoir
+Ubuntu saves: ~/.local/share/ChessHallucinationNoir
+  (or ChessHallucinationNoir under your custom XDG_DATA_HOME)
+Uninstall on Windows through Settings > Apps > Chess Hallucination Noir.
+Uninstall on Ubuntu through your software manager, or:
+
+  sudo apt remove chess-hallucination-noir
+
+COMPUTER REQUIREMENTS
+These packages target Intel / AMD 64-bit PCs with SSE4.2 support, not ARM devices.
+Use a graphics driver with OpenGL 3.3 support on Ubuntu; Windows can also use
+the included ANGLE backend with Direct3D 11. Installing the game does not
+replace a missing or unsupported graphics driver. Allow 1 GB of free disk space.
+Engine compatibility reference:
+https://docs.godotengine.org/en/4.7/about/system_requirements.html
+
+FILE CHECKS
+SHA256SUMS.txt lists checksums for both installers and this guide.
+Third-party engine, artwork, font and audio notices are included with the game.
+
+PLAY THE DEMO
+Choose Start > Demo. An 18-second live gameplay showcase leads into a short
+run with army setup, cards, chess, shopping, a Gambit, an event and the first boss.
+Choose Play now to skip the opening showcase. The session ends after 15 minutes,
+including time in menus. Normal campaign saves and profile unlocks stay intact.
+Demo progress lasts for the session; start another Demo to play again.

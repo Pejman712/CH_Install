@@ -1,299 +1,7 @@
 {
-  "editions": [
-    {
-      "id": "original",
-      "name": "Python",
-      "date": "Earliest preserved version",
-      "eyebrow": "THE FOUNDATION",
-      "title": "Chess. Cards. A strange new rulebook.",
-      "text": "The original Python game already combined chess, cards, a campaign, local and LAN play, and alternate board views.",
-      "tags": [
-        "Python",
-        "Pygame",
-        "Cards + chess"
-      ],
-      "screens": {
-        "menu": "original-menu",
-        "battle": "original-battle"
-      }
-    },
-    {
-      "id": "godot",
-      "name": "Godot",
-      "date": "The native migration",
-      "eyebrow": "A NEW ENGINE",
-      "title": "The same idea, rebuilt for desktop.",
-      "text": "Native scenes and GDScript brought the game into Godot. The early migration retained the original visual language.",
-      "tags": [
-        "Native scenes",
-        "GDScript",
-        "Desktop exports"
-      ],
-      "screens": {
-        "menu": "godot-menu",
-        "battle": "godot-battle",
-        "map": "godot-map",
-        "shop": "godot-shop"
-      }
-    },
-    {
-      "id": "retro",
-      "name": "Retro",
-      "date": "October 2026 archive",
-      "eyebrow": "EDITION 01",
-      "title": "Pixels. Paper. Bold borders.",
-      "text": "An independent edition explored pixel typography, ivory panels, framed cards and a more deliberately composed interface.",
-      "tags": [
-        "Pixel type",
-        "Ivory panels",
-        "Framed cards"
-      ],
-      "screens": {
-        "menu": "retro-menu",
-        "battle": "retro-battle",
-        "map": "retro-map",
-        "shop": "retro-shop"
-      }
-    },
-    {
-      "id": "ink",
-      "name": "Ink",
-      "date": "October 2026 archive",
-      "eyebrow": "EDITION 02",
-      "title": "The whole game, drawn in ink.",
-      "text": "Hand-ink card art, paper grain and lettering carried one visual treatment across menus, battles, shops and the comic.",
-      "tags": [
-        "Hand lettering",
-        "Hatched shadows",
-        "Inked comics"
-      ],
-      "screens": {
-        "menu": "ink-menu",
-        "battle": "ink-battle",
-        "map": "ink-map",
-        "shop": "ink-shop"
-      }
-    },
-    {
-      "id": "code",
-      "name": "Code",
-      "date": "October–November 2026 archive",
-      "eyebrow": "EDITION 03",
-      "title": "The terminal became part of the world.",
-      "text": "Built on Ink, Code introduced terminal windows, data streams and angular gold artwork. Story, secret objectives and audio expanded.",
-      "tags": [
-        "Terminal windows",
-        "Data streams",
-        "Branching story"
-      ],
-      "screens": {
-        "menu": "code-menu",
-        "battle": "code-battle",
-        "map": "code-map",
-        "shop": "code-shop"
-      }
-    },
-    {
-      "id": "noir",
-      "name": "Noir",
-      "date": "December 2026 · current release",
-      "eyebrow": "EDITION 04",
-      "title": "More atmosphere. Less interface.",
-      "text": "Noir carries the black-and-gold art forward with quieter menus, clearer actions, stronger reveals and a compact playable demo.",
-      "tags": [
-        "Black + gold",
-        "Playtest refinement",
-        "Installable demo"
-      ],
-      "screens": {
-        "menu": "noir-menu",
-        "battle": "noir-battle",
-        "map": "noir-map",
-        "shop": "noir-shop"
-      }
-    }
-  ],
+  "edition": "Noir",
+  "version": "2026.12.12.1",
   "assets": {
-    "original-menu": {
-      "src": "assets/original-menu.webp",
-      "small": "assets/original-menu-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Python · Menu",
-      "kind": "Gameplay capture",
-      "source": "build/ui-review/pygame-menu.png",
-      "source_sha256": "a18a5210abc09b1f68de009919aae1d2e1f177502fe77d50a719306015e4d48a"
-    },
-    "original-battle": {
-      "src": "assets/original-battle.webp",
-      "small": "assets/original-battle-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Python · Battle",
-      "kind": "Gameplay capture",
-      "source": "build/ui-review/pygame-battle.png",
-      "source_sha256": "94a86cde0ddfeea68234a90038e59936c110c512f2e8ea6f11ddcbc5a52be5b9"
-    },
-    "godot-menu": {
-      "src": "assets/godot-menu.webp",
-      "small": "assets/godot-menu-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Godot · Menu",
-      "kind": "Gameplay capture",
-      "source": "build/ui-review/godot-menu.png",
-      "source_sha256": "e132144165d2ccccef8c46ffbf14201d25df11ceaf3139bcc3607b2494cca8fb"
-    },
-    "godot-battle": {
-      "src": "assets/godot-battle.webp",
-      "small": "assets/godot-battle-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Godot · Battle",
-      "kind": "Gameplay capture",
-      "source": "build/ui-review/godot-battle.png",
-      "source_sha256": "f92392f9a56f6d587aad12c36dd8e312c7752b7aa3438ca15f518bc324499999"
-    },
-    "godot-map": {
-      "src": "assets/godot-map.webp",
-      "small": "assets/godot-map-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Godot · Map",
-      "kind": "Gameplay capture",
-      "source": "build/ui-review/godot-map.png",
-      "source_sha256": "42322e48d9b4ab1d27a466b17cb70627059235f0f6aaf18f13bfce5ba845fac0"
-    },
-    "godot-shop": {
-      "src": "assets/godot-shop.webp",
-      "small": "assets/godot-shop-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Godot · Shop",
-      "kind": "Gameplay capture",
-      "source": "build/ui-review/godot-shop.png",
-      "source_sha256": "50cb0de086b720aa06b88e1b480bc430617c76d05e591696f6c0aca467b37d32"
-    },
-    "retro-menu": {
-      "src": "assets/retro-menu.webp",
-      "small": "assets/retro-menu-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Retro · Menu",
-      "kind": "Gameplay capture",
-      "source": "editions/retro/build/screenshots/menu.png",
-      "source_sha256": "40b71017d4b9f7617e6c928caa21301038e3a0440a6934731d33277ca09cc7d2"
-    },
-    "retro-battle": {
-      "src": "assets/retro-battle.webp",
-      "small": "assets/retro-battle-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Retro · Battle",
-      "kind": "Gameplay capture",
-      "source": "editions/retro/build/screenshots/battle.png",
-      "source_sha256": "d75536d4e7821c19886d94c24ae86aa1c0241b5de47e7a5acb234c2d4a68743c"
-    },
-    "retro-map": {
-      "src": "assets/retro-map.webp",
-      "small": "assets/retro-map-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Retro · Map",
-      "kind": "Gameplay capture",
-      "source": "editions/retro/build/screenshots/map.png",
-      "source_sha256": "2588c92376745630cd7cb11df688792c7689f1fdda2df8cd32f8fc91345535db"
-    },
-    "retro-shop": {
-      "src": "assets/retro-shop.webp",
-      "small": "assets/retro-shop-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Retro · Shop",
-      "kind": "Gameplay capture",
-      "source": "editions/retro/build/screenshots/shop.png",
-      "source_sha256": "ed2461005e5ff676a2d21ee5382888dfebbff7c55046ca4dd1ce7f40578c33c0"
-    },
-    "ink-menu": {
-      "src": "assets/ink-menu.webp",
-      "small": "assets/ink-menu-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Ink · Menu",
-      "kind": "Gameplay capture",
-      "source": "editions/ink/design-reference/ui-2026-10-21/applied/01-menu.png",
-      "source_sha256": "5242e006ed18c27938197bcac776f707e492d13b0de7f126fc658d0b6a827fac"
-    },
-    "ink-battle": {
-      "src": "assets/ink-battle.webp",
-      "small": "assets/ink-battle-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Ink · Battle",
-      "kind": "Gameplay capture",
-      "source": "editions/ink/design-reference/ui-2026-10-21/applied/34-battle.png",
-      "source_sha256": "8d6dca915ecaffda171c6bbc2b7e9e2cf2186dde63f963bf8fbc2f2bbaf68478"
-    },
-    "ink-map": {
-      "src": "assets/ink-map.webp",
-      "small": "assets/ink-map-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Ink · Map",
-      "kind": "Gameplay capture",
-      "source": "editions/ink/design-reference/ui-2026-10-21/applied/16-map.png",
-      "source_sha256": "14d9422180fdece73d055f5d99caa418f770293160f380ddf9dbe9262a43848d"
-    },
-    "ink-shop": {
-      "src": "assets/ink-shop.webp",
-      "small": "assets/ink-shop-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Ink · Shop",
-      "kind": "Gameplay capture",
-      "source": "editions/ink/design-reference/ui-2026-10-21/applied/21-shop.png",
-      "source_sha256": "f50284ef22f259cd2c20107f8ea705260471bcbe6941c160b0f953eaaf0b21a7"
-    },
-    "code-menu": {
-      "src": "assets/code-menu.webp",
-      "small": "assets/code-menu-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Code · Menu",
-      "kind": "Gameplay capture",
-      "source": "editions/code/design-reference/applied/01-menu.png",
-      "source_sha256": "10cdaf6c5bfe2c6c92306c33ce2afc11340842ddf3cf97dd5fae52dca007c49d"
-    },
-    "code-battle": {
-      "src": "assets/code-battle.webp",
-      "small": "assets/code-battle-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Code · Battle",
-      "kind": "Gameplay capture",
-      "source": "editions/code/design-reference/applied/34-battle.png",
-      "source_sha256": "de46d8dff9db18bfd13b0d14253564f5f45394da4622d7264b4c289dc5ac6079"
-    },
-    "code-map": {
-      "src": "assets/code-map.webp",
-      "small": "assets/code-map-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Code · Map",
-      "kind": "Gameplay capture",
-      "source": "editions/code/design-reference/applied/16-map.png",
-      "source_sha256": "665cacdad56c27880132fbe36b1974dd35b608bb07a4bcaa98ac522f51516e65"
-    },
-    "code-shop": {
-      "src": "assets/code-shop.webp",
-      "small": "assets/code-shop-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Code · Shop",
-      "kind": "Gameplay capture",
-      "source": "editions/code/design-reference/applied/21-shop.png",
-      "source_sha256": "0e714b56e0423e678494ae472f4a4f4b66f4ca36b64103c4a3bc10efc7e81692"
-    },
     "noir-menu": {
       "src": "assets/noir-menu.webp",
       "small": "assets/noir-menu-small.webp",
@@ -333,166 +41,6 @@
       "kind": "Gameplay capture",
       "source": "editions/noir/output/reviews/demo-20261212.1/11-expanded-shop.png",
       "source_sha256": "1be06fa23deadaea6ea4e54ba3b2e5137d5f435937d58ca1d9f29a13427bea68"
-    },
-    "art-original-glitch": {
-      "src": "assets/art-original-glitch.webp",
-      "small": "assets/art-original-glitch-small.webp",
-      "width": 700,
-      "height": 921,
-      "caption": "Glitch · Original",
-      "kind": "Production artwork",
-      "source": "assets/cards/glitch.png",
-      "source_sha256": "a7e0e89f7157c2347825ac4eb1e91b8c6761452b22ac2400ea8445ca111b02ff"
-    },
-    "art-original-armageddon": {
-      "src": "assets/art-original-armageddon.webp",
-      "small": "assets/art-original-armageddon-small.webp",
-      "width": 700,
-      "height": 933,
-      "caption": "Armageddon · Original",
-      "kind": "Production artwork",
-      "source": "assets/cards/armageddon.png",
-      "source_sha256": "ed1b0e8d9a07924ecc775704d5b3d1ad2686b1054ceb459c71ff23ac1ce1a6be"
-    },
-    "art-retro-glitch": {
-      "src": "assets/art-retro-glitch.webp",
-      "small": "assets/art-retro-glitch-small.webp",
-      "width": 700,
-      "height": 1050,
-      "caption": "Glitch · Retro",
-      "kind": "Production artwork",
-      "source": "editions/retro/godot/resources/flat-cards-v1/card_glitch.png",
-      "source_sha256": "8ec36e2111e83350a39a335a73daf1a3754f1a43a3ea4820de6199f4634b358c"
-    },
-    "art-retro-armageddon": {
-      "src": "assets/art-retro-armageddon.webp",
-      "small": "assets/art-retro-armageddon-small.webp",
-      "width": 700,
-      "height": 1050,
-      "caption": "Armageddon · Retro",
-      "kind": "Production artwork",
-      "source": "editions/retro/godot/resources/flat-cards-v1/card_armageddon.png",
-      "source_sha256": "dad392b2c904868e93b706e71fd42c88782abde2335b42f11b31f38512930a97"
-    },
-    "art-ink-glitch": {
-      "src": "assets/art-ink-glitch.webp",
-      "small": "assets/art-ink-glitch-small.webp",
-      "width": 700,
-      "height": 1050,
-      "caption": "Glitch · Ink",
-      "kind": "Production artwork",
-      "source": "editions/ink/godot/resources/flat-cards-v1/card_glitch.png",
-      "source_sha256": "b886f79201660c6f9c313576b47c23dcb1a8324d09557d8848e8adf43947d089"
-    },
-    "art-ink-armageddon": {
-      "src": "assets/art-ink-armageddon.webp",
-      "small": "assets/art-ink-armageddon-small.webp",
-      "width": 700,
-      "height": 1050,
-      "caption": "Armageddon · Ink",
-      "kind": "Production artwork",
-      "source": "editions/ink/godot/resources/flat-cards-v1/card_armageddon.png",
-      "source_sha256": "c3f24c155f603a2a9334fab63c7c4c96f6a48c4a8f4466edfceebc5646f5d666"
-    },
-    "art-code-glitch": {
-      "src": "assets/art-code-glitch.webp",
-      "small": "assets/art-code-glitch-small.webp",
-      "width": 700,
-      "height": 1050,
-      "caption": "Glitch · Code",
-      "kind": "Production artwork",
-      "source": "editions/code/godot/resources/flat-cards-v1/card_glitch.png",
-      "source_sha256": "21881a6b2a810753d0bd428ae0ac53b8f7431f6382a8fc3a3991966f9113a5e0"
-    },
-    "art-code-armageddon": {
-      "src": "assets/art-code-armageddon.webp",
-      "small": "assets/art-code-armageddon-small.webp",
-      "width": 700,
-      "height": 1050,
-      "caption": "Armageddon · Code",
-      "kind": "Production artwork",
-      "source": "editions/code/godot/resources/flat-cards-v1/card_armageddon.png",
-      "source_sha256": "d333b045a5a5a0cda03a4db7cb8aa7eeeb96d462942cce9955eaff24e3963013"
-    },
-    "comic-retro": {
-      "src": "assets/comic-retro.webp",
-      "small": "assets/comic-retro-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Retro · the office",
-      "kind": "Gameplay capture",
-      "source": "editions/retro/build/screenshots/comic-01-office.png",
-      "source_sha256": "a16eacc7e93e3b5515e498bec43f9eb696c11376471a2fbf906ae1e204c16652"
-    },
-    "comic-ink": {
-      "src": "assets/comic-ink.webp",
-      "small": "assets/comic-ink-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Ink · the office",
-      "kind": "Gameplay capture",
-      "source": "editions/ink/design-reference/ui-2026-10-21/applied/53-comic-office.png",
-      "source_sha256": "cf7e2eb874a9e45c4cde141193fbd79e1b7ebc4015b9a973935b630108c703f7"
-    },
-    "comic-code": {
-      "src": "assets/comic-code.webp",
-      "small": "assets/comic-code-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Code · the office",
-      "kind": "Gameplay capture",
-      "source": "editions/code/design-reference/applied/53-comic-office.png",
-      "source_sha256": "9d23b8fca37e3c35b4179f19c3a6a42e457b3287ad5538c3a9b1df6c1707dfb2"
-    },
-    "comic-manual": {
-      "src": "assets/comic-manual.webp",
-      "small": "assets/comic-manual-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Noir · Switch to manual editing.",
-      "kind": "Gameplay capture",
-      "source": "editions/noir/output/reviews/2026-12-11/02-manual-mode.png",
-      "source_sha256": "70a29e713e4a7232436093cc39e56b07650f7ff6a114d9c835ca0a641d714894"
-    },
-    "comic-wakes": {
-      "src": "assets/comic-wakes.webp",
-      "small": "assets/comic-wakes-small.webp",
-      "width": 1536,
-      "height": 1024,
-      "caption": "Noir · a pawn wakes",
-      "kind": "Production comic sheet",
-      "source": "editions/noir/project/godot/resources/story-comics-v5/04-a-pawn-wakes.png",
-      "source_sha256": "31beafe334a556efee639efa3b6b682d1cdb9cd458d7c2376e900b32e792adb5"
-    },
-    "comic-pillars": {
-      "src": "assets/comic-pillars.webp",
-      "small": "assets/comic-pillars-small.webp",
-      "width": 1536,
-      "height": 1024,
-      "caption": "Noir · the three objectives",
-      "kind": "Production comic sheet",
-      "source": "editions/noir/project/godot/resources/story-comics-v5/16-three-pillars.png",
-      "source_sha256": "787c738944a24d6f8b02f296b132d144512ddf9fd54f2308de437f43621abb2c"
-    },
-    "menu-concept-one": {
-      "src": "assets/menu-concept-one.webp",
-      "small": "assets/menu-concept-one-small.webp",
-      "width": 1600,
-      "height": 900,
-      "caption": "Centered menu · first concept",
-      "kind": "AI-assisted design concept",
-      "source": "editions/noir/output/ui-concepts/centered-menu-preview.png",
-      "source_sha256": "e33f07ad1fc2f78f6826d29f93f7eaa1484ea5d20db8cba3545496259fa2c027"
-    },
-    "menu-concept-two": {
-      "src": "assets/menu-concept-two.webp",
-      "small": "assets/menu-concept-two-small.webp",
-      "width": 1600,
-      "height": 902,
-      "caption": "Horizontal code bars · refined concept",
-      "kind": "AI-assisted design concept",
-      "source": "editions/noir/output/ui-concepts/centered-menu-horizontal-code-preview.png",
-      "source_sha256": "330601cc9bf2b3bec2780a3cf7843e14785e3338f53901c83405e4df84fdccee"
     },
     "current-travelers": {
       "src": "assets/current-travelers.webp",
@@ -614,36 +162,6 @@
       "source": "editions/noir/output/reviews/demo-20261212.1/01-demo-menu.png",
       "source_sha256": "eafc4ad6ed620df0cc141707c0f8430292f55b2dddc10a646c43bab86c6ad11a"
     },
-    "ubuntu-build": {
-      "src": "assets/ubuntu-build.webp",
-      "small": "assets/ubuntu-build-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Installed Ubuntu build · army setup",
-      "kind": "Gameplay capture",
-      "source": "editions/noir/output/reviews/demo-20261212.1/ubuntu-demo-army.png",
-      "source_sha256": "744462de360b65d278a595a238d167f4b602dd8250c88215cade290436a46eb6"
-    },
-    "windows-build": {
-      "src": "assets/windows-build.webp",
-      "small": "assets/windows-build-small.webp",
-      "width": 1280,
-      "height": 720,
-      "caption": "Installed Windows build under Wine · army setup",
-      "kind": "Gameplay capture",
-      "source": "editions/noir/output/reviews/demo-20261212.1/windows-demo-army.png",
-      "source_sha256": "2c35da1d4570ec0e037d03a2310634d669997e76ff462735f6acc571b7870fb9"
-    },
-    "trailer-poster": {
-      "src": "assets/trailer-poster.webp",
-      "small": "assets/trailer-poster-small.webp",
-      "width": 1600,
-      "height": 900,
-      "caption": "Chess Hallucination Noir · trailer",
-      "kind": "Trailer poster",
-      "source": "editions/noir/output/trailer/poster.jpg",
-      "source_sha256": "48c0f8b54f291fec6a31eb3a406af3f70b8be0358e7e06c6d7b19ee4f915680f"
-    },
     "new-sniper": {
       "src": "assets/new-sniper.webp",
       "small": "assets/new-sniper-small.webp",
@@ -674,6 +192,16 @@
       "source": "editions/noir/project/godot/resources/flat-cards-v1/card_eyeforaneye.png",
       "source_sha256": "8c7f373116f6d803fa3f1a232786fa01d7dbaaf4956ff683a457d3c95d110900"
     },
+    "trailer-poster": {
+      "src": "assets/trailer-poster.webp",
+      "small": "assets/trailer-poster-small.webp",
+      "width": 1600,
+      "height": 900,
+      "caption": "Chess Hallucination Noir · trailer",
+      "kind": "Trailer poster",
+      "source": "editions/noir/output/trailer/poster.jpg",
+      "source_sha256": "48c0f8b54f291fec6a31eb3a406af3f70b8be0358e7e06c6d7b19ee4f915680f"
+    },
     "arcana-chariot": {
       "src": "assets/arcana-chariot.webp",
       "small": "assets/arcana-chariot-small.webp",
@@ -683,16 +211,2570 @@
       "kind": "Production artwork",
       "source": "editions/noir/project/godot/resources/arcana-v1/chariot.png",
       "source_sha256": "7015f2d188af88259699d788a44e9d0c426096284c90352aad407d31e77c6c9a"
-    },
-    "arcana-wheel_of_fortune": {
-      "src": "assets/arcana-wheel_of_fortune.webp",
-      "small": "assets/arcana-wheel_of_fortune-small.webp",
-      "width": 700,
-      "height": 1050,
-      "caption": "Wheel Of Fortune",
-      "kind": "Production artwork",
-      "source": "editions/noir/project/godot/resources/arcana-v1/wheel_of_fortune.png",
-      "source_sha256": "8a1f0fabb2251e0561f959991d4f6f0302275a0b181f7f596338f0603dc08255"
     }
-  }
+  },
+  "videos": [
+    {
+      "id": "trailer",
+      "title": "The Noir trailer",
+      "group": "gameplay",
+      "kind": "Edited gameplay trailer",
+      "description": "Thirty seconds of real game captures. Cards, Glitch, the journey and the first boss.",
+      "src": "media/trailer.mp4",
+      "poster": "media/trailer.webp",
+      "duration": 30.016,
+      "bytes": 4294041,
+      "hasAudio": true,
+      "source": "editions/noir/output/trailer/Chess-Hallucination-Trailer-30s.mp4",
+      "start": 0,
+      "sha256": "a0fcf0d5416849233297a1ce072dfaffb9def9722d148b68db842f77a66fc77c"
+    },
+    {
+      "id": "opening",
+      "title": "The title comes alive",
+      "group": "origins",
+      "kind": "Recorded startup animation",
+      "description": "Random tiles reveal CHESS. HALLUCINATION rises into the menu.",
+      "src": "media/opening.mp4",
+      "poster": "media/opening.webp",
+      "duration": 3.0,
+      "bytes": 590442,
+      "hasAudio": false,
+      "source": "editions/noir/output/ui-concepts/game-update/opening.mp4",
+      "start": 0,
+      "sha256": "58d0d0bf090fd90a158767de0d79bb6cd1d0400585f50e89db5246635a7a1ef5"
+    },
+    {
+      "id": "sniper",
+      "title": "The bishop returns",
+      "group": "gameplay",
+      "kind": "Captured gameplay · staged position",
+      "description": "A staged Sniper encounter, resolved by the real game rules.",
+      "src": "media/sniper.mp4",
+      "poster": "media/sniper.webp",
+      "duration": 3.667,
+      "bytes": 687824,
+      "hasAudio": false,
+      "source": "Archived trailer recording / source.avi",
+      "start": 21.2,
+      "sha256": "46e38cb9d46e6950339315ccb6527e6a03f148c472f9af72d8bbb47a2b304f54"
+    },
+    {
+      "id": "armageddon",
+      "title": "Break the board",
+      "group": "gameplay",
+      "kind": "Captured gameplay · staged position",
+      "description": "Armageddon in the native game: a card changes the battlefield.",
+      "src": "media/armageddon.mp4",
+      "poster": "media/armageddon.webp",
+      "duration": 3.667,
+      "bytes": 823494,
+      "hasAudio": false,
+      "source": "Archived trailer recording / source.avi",
+      "start": 25.633333333333333,
+      "sha256": "c3af4860f5dc082d4e91af918ac73155b0c8447e2648bdcf6a5fbe0af3826055"
+    },
+    {
+      "id": "glitch",
+      "title": "A piece outside the rules",
+      "group": "gameplay",
+      "kind": "Captured gameplay · staged position",
+      "description": "The Glitch is summoned, then moves across the board.",
+      "src": "media/glitch.mp4",
+      "poster": "media/glitch.webp",
+      "duration": 3.367,
+      "bytes": 630677,
+      "hasAudio": false,
+      "source": "Archived trailer recording / source.avi",
+      "start": 30.033333333333335,
+      "sha256": "ac3f63c2ffb77b211ab34941e6c6860851da70431bc06a715b5926c4b058a2d5"
+    },
+    {
+      "id": "boss",
+      "title": "Meet the frightened king",
+      "group": "gameplay",
+      "kind": "Captured gameplay · staged position",
+      "description": "A staged opening of the first boss encounter.",
+      "src": "media/boss.mp4",
+      "poster": "media/boss.webp",
+      "duration": 5.1,
+      "bytes": 1145665,
+      "hasAudio": false,
+      "source": "Archived trailer recording / source.avi",
+      "start": 34.43333333333333,
+      "sha256": "dbcb5e88a5cd740396d96496b68ebab5e6bfc1dec146401eb338cb4355bb5fce"
+    }
+  ],
+  "cards": [
+    {
+      "id": "pawntastic",
+      "title": "Pawntastic",
+      "category": "piece",
+      "rarity": "common",
+      "tiers": [
+        "MOVE pawn 1–4 forward.",
+        "MOVE pawn 1–5 forward.",
+        "MOVE pawn 1–6 forward.",
+        "MOVE pawn 1–7 forward. Gain 1 LIFE."
+      ],
+      "effects": [
+        "MOVE pawn 1–4 forward.",
+        "MOVE pawn 1–5 forward.",
+        "MOVE pawn 1–6 forward.",
+        "MOVE pawn 1–7 forward. Gain 1 LIFE."
+      ],
+      "costs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "spawn": "1 pawn.",
+      "src": "cards/pawntastic.webp",
+      "source": "editions/noir/project/godot/resources/cards/pawntastic.tres",
+      "source_sha256": "2c241828b31fbce87a8678ef893275789cc3c16deaf81d99414d371a86f4230a"
+    },
+    {
+      "id": "bishock",
+      "title": "Bishock",
+      "category": "piece",
+      "rarity": "common",
+      "tiers": [
+        "DESTROY this bishop and non-kings on its diagonals; 2 tiles range. No MONEY payout.",
+        "DESTROY this bishop and non-kings on its diagonals; 3 tiles range. No MONEY payout.",
+        "DESTROY this bishop and non-kings on its diagonals; 4 tiles range. No MONEY payout.",
+        "DESTROY this bishop and non-kings on its diagonals; unlimited range. No MONEY payout."
+      ],
+      "effects": [
+        "DESTROY this bishop and non-kings on its diagonals; 2 tiles range. No MONEY payout.",
+        "DESTROY this bishop and non-kings on its diagonals; 3 tiles range. No MONEY payout.",
+        "DESTROY this bishop and non-kings on its diagonals; 4 tiles range. No MONEY payout.",
+        "DESTROY this bishop and non-kings on its diagonals; unlimited range. No MONEY payout."
+      ],
+      "costs": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "spawn": "1 bishop.",
+      "src": "cards/bishock.webp",
+      "source": "editions/noir/project/godot/resources/cards/bishock.tres",
+      "source_sha256": "ddb1b711316d9f7ac3390177ccd126a2279ceee21aec70d3af174922561f9d7c"
+    },
+    {
+      "id": "rookdemon",
+      "title": "Rookdemon",
+      "category": "piece",
+      "rarity": "common",
+      "tiers": [
+        "MOVE rook: FIRE trail for 1 move(s).",
+        "MOVE rook: FIRE trail for 2 move(s).",
+        "MOVE rook: FIRE trail for 4 move(s).",
+        "MOVE rook: FIRE trail for 6 move(s)."
+      ],
+      "effects": [
+        "MOVE rook: FIRE trail for 1 move(s).",
+        "MOVE rook: FIRE trail for 2 move(s).",
+        "MOVE rook: FIRE trail for 4 move(s).",
+        "MOVE rook: FIRE trail for 6 move(s)."
+      ],
+      "costs": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "spawn": "1 rook.",
+      "src": "cards/rookdemon.webp",
+      "source": "editions/noir/project/godot/resources/cards/rookdemon.tres",
+      "source_sha256": "ab53ca9bfa50c03cfc0b5f1be0fdad65124ef982d03e527a2a699781e9bd7310"
+    },
+    {
+      "id": "windknight",
+      "title": "Windknight",
+      "category": "piece",
+      "rarity": "common",
+      "tiers": [
+        "MOVE knight 1 times this turn.",
+        "MOVE knight 2 times this turn.",
+        "MOVE knight 3 times this turn.",
+        "MOVE knight 4 times this turn."
+      ],
+      "effects": [
+        "MOVE knight 1 times this turn.",
+        "MOVE knight 2 times this turn.",
+        "MOVE knight 3 times this turn.",
+        "MOVE knight 4 times this turn."
+      ],
+      "costs": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "spawn": "1 knight. MONEY +2 max; refund below cost.",
+      "src": "cards/windknight.webp",
+      "source": "editions/noir/project/godot/resources/cards/windknight.tres",
+      "source_sha256": "8a2f7b5515cb6814f9d2f6669e29479c0926c3cfe93f905683b1c73487e64c16"
+    },
+    {
+      "id": "queentum",
+      "title": "Queentum",
+      "category": "piece",
+      "rarity": "common",
+      "tiers": [
+        "MOVE queen to any legal tile.",
+        "MOVE queen to any legal tile. 50% to DESTROY adjacent non-kings, both sides.",
+        "MOVE queen to any legal tile. 75% to DESTROY adjacent non-kings, both sides.",
+        "MOVE queen to any legal tile. 100% to DESTROY adjacent non-kings, both sides."
+      ],
+      "effects": [
+        "MOVE queen to any legal tile.",
+        "MOVE queen to any legal tile. 50% to DESTROY adjacent non-kings, both sides.",
+        "MOVE queen to any legal tile. 75% to DESTROY adjacent non-kings, both sides.",
+        "MOVE queen to any legal tile. 100% to DESTROY adjacent non-kings, both sides."
+      ],
+      "costs": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "spawn": "1 queen.",
+      "src": "cards/queentum.webp",
+      "source": "editions/noir/project/godot/resources/cards/queentum.tres",
+      "source_sha256": "49e73edf0fd6935ba0bf0e6da6bc7f26b06e283796f3846fd748e1b6b2288132"
+    },
+    {
+      "id": "longlivetheking",
+      "title": "LongLiveTheKing",
+      "category": "piece",
+      "rarity": "common",
+      "tiers": [
+        "MOVE king to a safe corner. SPAWN pawn guards, LIFE 1.",
+        "MOVE king to a safe corner. SPAWN knight guards, LIFE 1.",
+        "MOVE king to a safe corner. SPAWN pawn guards, LIFE 2.",
+        "MOVE king to a safe corner. SPAWN knight guards, LIFE 2."
+      ],
+      "effects": [
+        "MOVE king to a safe corner. SPAWN pawn guards, LIFE 1.",
+        "MOVE king to a safe corner. SPAWN knight guards, LIFE 1.",
+        "MOVE king to a safe corner. SPAWN pawn guards, LIFE 2.",
+        "MOVE king to a safe corner. SPAWN knight guards, LIFE 2."
+      ],
+      "costs": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "spawn": "1 king. Your kings: LIFE 2 max.",
+      "src": "cards/longlivetheking.webp",
+      "source": "editions/noir/project/godot/resources/cards/longlivetheking.tres",
+      "source_sha256": "9ec7210f48c16c107205482aca9484b70f59d1efb601064d9279aed8c26214f1"
+    },
+    {
+      "id": "royalty",
+      "title": "Royalty",
+      "category": "power",
+      "rarity": "common",
+      "tiers": [
+        "1 pawn(s) MOVE and capture like kings.",
+        "1 pawn(s) MOVE and capture like kings.",
+        "2 pawn(s) MOVE and capture like kings.",
+        "3 pawn(s) MOVE and capture like kings."
+      ],
+      "effects": [
+        "1 pawn(s) MOVE and capture like kings.",
+        "1 pawn(s) MOVE and capture like kings.",
+        "2 pawn(s) MOVE and capture like kings.",
+        "3 pawn(s) MOVE and capture like kings."
+      ],
+      "costs": [
+        14,
+        12,
+        12,
+        12
+      ],
+      "spawn": "",
+      "src": "cards/royalty.webp",
+      "source": "editions/noir/project/godot/resources/cards/royalty.tres",
+      "source_sha256": "6a04ee4c15582e457a8e6a0644215ecfe8905a72a8020273d2e7e5e4376df0d2"
+    },
+    {
+      "id": "pawboon",
+      "title": "Pawboon",
+      "category": "action",
+      "rarity": "common",
+      "tiers": [
+        "DESTROY pawn + non-kings in 2×2.",
+        "DESTROY pawn + non-kings in 3×3.",
+        "DESTROY pawn + non-kings in 3×3. FIRE for 1 full round(s).",
+        "DESTROY pawn + non-kings in 3×3. FIRE for 2 full round(s)."
+      ],
+      "effects": [
+        "DESTROY pawn + non-kings in 2×2.",
+        "DESTROY pawn + non-kings in 3×3.",
+        "DESTROY pawn + non-kings in 3×3. FIRE for 1 full round(s).",
+        "DESTROY pawn + non-kings in 3×3. FIRE for 2 full round(s)."
+      ],
+      "costs": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "spawn": "1 pawn. LIFE 2.",
+      "src": "cards/pawboon.webp",
+      "source": "editions/noir/project/godot/resources/cards/pawboon.tres",
+      "source_sha256": "1d23190ff1d7f3ea3d9970a463da802cb6f8a61c9df7d49ccbfb0f2ae5b83c92"
+    },
+    {
+      "id": "majestic",
+      "title": "Majestic",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "Each marked knight: 20% death-revenge chance per round.",
+        "Each marked knight: 30% death-revenge chance per round.",
+        "Each marked knight: 50% death-revenge chance per round.",
+        "Each marked knight: 70% death-revenge chance per round."
+      ],
+      "effects": [
+        "Each marked knight: 20% death-revenge chance per round.",
+        "Each marked knight: 30% death-revenge chance per round.",
+        "Each marked knight: 50% death-revenge chance per round.",
+        "Each marked knight: 70% death-revenge chance per round."
+      ],
+      "costs": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "spawn": "",
+      "src": "cards/majestic.webp",
+      "source": "editions/noir/project/godot/resources/cards/majestic.tres",
+      "source_sha256": "dd69e1c1806de42032dd86f7d6a274cd28b2d0f8d0c50f98e1307365b3efe8d8"
+    },
+    {
+      "id": "forkmaster",
+      "title": "Forkmaster",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "DESTROY non-kings a knight attacks.",
+        "DESTROY non-kings a knight attacks.",
+        "DESTROY non-kings a knight attacks.",
+        "DESTROY non-kings a knight attacks."
+      ],
+      "effects": [
+        "DESTROY non-kings a knight attacks.",
+        "DESTROY non-kings a knight attacks.",
+        "DESTROY non-kings a knight attacks.",
+        "DESTROY non-kings a knight attacks."
+      ],
+      "costs": [
+        16,
+        13,
+        10,
+        7
+      ],
+      "spawn": "2 knights. Random empty tiles.",
+      "src": "cards/forkmaster.webp",
+      "source": "editions/noir/project/godot/resources/cards/forkmaster.tres",
+      "source_sha256": "c941a61c3f58aa06063aad5445cb4328b90b15e1f869a5c91382ac87475a8232"
+    },
+    {
+      "id": "faithfull",
+      "title": "Faithfull",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "No bishop for 3 rounds? SPAWN up to 0 bishops.",
+        "No bishop for 3 rounds? SPAWN up to 1 bishops.",
+        "No bishop for 3 rounds? SPAWN up to 2 bishops.",
+        "No bishop for 3 rounds? SPAWN up to 3 bishops."
+      ],
+      "effects": [
+        "No bishop for 3 rounds? SPAWN up to 0 bishops.",
+        "No bishop for 3 rounds? SPAWN up to 1 bishops.",
+        "No bishop for 3 rounds? SPAWN up to 2 bishops.",
+        "No bishop for 3 rounds? SPAWN up to 3 bishops."
+      ],
+      "costs": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "spawn": "",
+      "src": "cards/faithfull.webp",
+      "source": "editions/noir/project/godot/resources/cards/faithfull.tres",
+      "source_sha256": "f9f8cbb8c36cd1fd40322c6f6ea4199ae32296fc8be10092d1169d185eaeddb8"
+    },
+    {
+      "id": "lastrites",
+      "title": "Last Rites",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "Only king + bishop? DESTROY diagonal tiles.",
+        "Only king + bishop? DESTROY diagonal tiles.",
+        "Only king + bishop? DESTROY diagonal tiles.",
+        "Only king + bishop? DESTROY diagonal tiles."
+      ],
+      "effects": [
+        "Only king + bishop? DESTROY diagonal tiles.",
+        "Only king + bishop? DESTROY diagonal tiles.",
+        "Only king + bishop? DESTROY diagonal tiles.",
+        "Only king + bishop? DESTROY diagonal tiles."
+      ],
+      "costs": [
+        35,
+        28,
+        21,
+        14
+      ],
+      "spawn": "3 diagonal bishops. King alone? LIFE 2.",
+      "src": "cards/lastrites.webp",
+      "source": "editions/noir/project/godot/resources/cards/lastrites.tres",
+      "source_sha256": "3472a72c39d4d6d60ea773d61696af3bdc209135fc8f5f1f17571fc8db7ae8ce"
+    },
+    {
+      "id": "stronghold",
+      "title": "Stronghold",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "Each marked rook: 20% PROTECT chance per round.",
+        "Each marked rook: 30% PROTECT chance per round.",
+        "Each marked rook: 40% PROTECT chance per round.",
+        "Each marked rook: 50% PROTECT chance per round."
+      ],
+      "effects": [
+        "Each marked rook: 20% PROTECT chance per round.",
+        "Each marked rook: 30% PROTECT chance per round.",
+        "Each marked rook: 40% PROTECT chance per round.",
+        "Each marked rook: 50% PROTECT chance per round."
+      ],
+      "costs": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "spawn": "",
+      "src": "cards/stronghold.webp",
+      "source": "editions/noir/project/godot/resources/cards/stronghold.tres",
+      "source_sha256": "6c8da3571ce4b5bfc0fd3ad999a55a029a48b123d7f22bbc612a80c0b82dbcdc"
+    },
+    {
+      "id": "charggee",
+      "title": "CHARGGEE",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Rook captures: DESTROY non-kings in a plus, range 1. This turn.",
+        "Rook captures: DESTROY non-kings in a plus, range 1. This turn. FIRE for 1 full round(s).",
+        "Rook captures: DESTROY non-kings in a plus, range 1. This turn. FIRE for 2 full round(s).",
+        "Rook captures: DESTROY non-kings in a plus, range 2. This turn."
+      ],
+      "effects": [
+        "Rook captures: DESTROY non-kings in a plus, range 1. This turn.",
+        "Rook captures: DESTROY non-kings in a plus, range 1. This turn. FIRE for 1 full round(s).",
+        "Rook captures: DESTROY non-kings in a plus, range 1. This turn. FIRE for 2 full round(s).",
+        "Rook captures: DESTROY non-kings in a plus, range 2. This turn."
+      ],
+      "costs": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "spawn": "1 rook. FREE MOVE once; no capture. This turn.",
+      "src": "cards/charggee.webp",
+      "source": "editions/noir/project/godot/resources/cards/charggee.tres",
+      "source_sha256": "fc0b07d14b274eb6668a38ee996d48cf5d4ef5157088a7298800fa286181141a"
+    },
+    {
+      "id": "despair",
+      "title": "Despair",
+      "category": "power",
+      "rarity": "rare",
+      "tiers": [
+        "Each queen: 0% instant-win chance per round (50% total cap).",
+        "Each queen: 1% instant-win chance per round (50% total cap).",
+        "Each queen: 2% instant-win chance per round (50% total cap).",
+        "Each queen: 3% instant-win chance per round (50% total cap)."
+      ],
+      "effects": [
+        "Each queen: 0% instant-win chance per round (50% total cap).",
+        "Each queen: 1% instant-win chance per round (50% total cap).",
+        "Each queen: 2% instant-win chance per round (50% total cap).",
+        "Each queen: 3% instant-win chance per round (50% total cap)."
+      ],
+      "costs": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "spawn": "",
+      "src": "cards/despair.webp",
+      "source": "editions/noir/project/godot/resources/cards/despair.tres",
+      "source_sha256": "9be0e79f67f17405a408bc43f39a39f58dba053710991353593acbfe4e397a02"
+    },
+    {
+      "id": "confidence",
+      "title": "Confidence",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "UPGRADE all adjacent pieces, both sides.",
+        "UPGRADE all adjacent pieces, both sides.",
+        "UPGRADE all adjacent pieces, both sides.",
+        "UPGRADE all adjacent pieces, both sides."
+      ],
+      "effects": [
+        "UPGRADE all adjacent pieces, both sides.",
+        "UPGRADE all adjacent pieces, both sides.",
+        "UPGRADE all adjacent pieces, both sides.",
+        "UPGRADE all adjacent pieces, both sides."
+      ],
+      "costs": [
+        22,
+        18,
+        14,
+        9
+      ],
+      "spawn": "1 queen + up to 3 pawns. Next turn end: LIFE 2 max.",
+      "src": "cards/confidence.webp",
+      "source": "editions/noir/project/godot/resources/cards/confidence.tres",
+      "source_sha256": "88f16e11c0b325af4826fe4dfbdb5b6fb64e5c9dae8b2de4412472af37cc0f83"
+    },
+    {
+      "id": "chill",
+      "title": "Chill",
+      "category": "power",
+      "rarity": "common",
+      "tiers": [
+        "Skip moving 0 times.",
+        "Skip moving 3 times.",
+        "Skip moving 6 times.",
+        "Skip moving 9 times."
+      ],
+      "effects": [
+        "Skip moving 0 times.",
+        "Skip moving 3 times.",
+        "Skip moving 6 times.",
+        "Skip moving 9 times."
+      ],
+      "costs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "spawn": "",
+      "src": "cards/chill.webp",
+      "source": "editions/noir/project/godot/resources/cards/chill.tres",
+      "source_sha256": "1cf1dc85694801d6e38b6c743fb5c9432d93218c991451591e91d774c5867282"
+    },
+    {
+      "id": "switchero",
+      "title": "Switchero",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "CONVERT every piece to the opposite side.",
+        "CONVERT every piece to the opposite side.",
+        "CONVERT every piece to the opposite side.",
+        "CONVERT every piece to the opposite side."
+      ],
+      "effects": [
+        "CONVERT every piece to the opposite side.",
+        "CONVERT every piece to the opposite side.",
+        "CONVERT every piece to the opposite side.",
+        "CONVERT every piece to the opposite side."
+      ],
+      "costs": [
+        20,
+        16,
+        12,
+        8
+      ],
+      "spawn": "1 rook + mirrored enemy pawn. CONVERT after enemy turn.",
+      "src": "cards/switchero.webp",
+      "source": "editions/noir/project/godot/resources/cards/switchero.tres",
+      "source_sha256": "a1cff461be3492d416b5c9c54e608686bce0708e35d103d16b75b97e7367ec06"
+    },
+    {
+      "id": "prophecy",
+      "title": "The Prophecy",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "UPGRADE all your pawns to queens.",
+        "UPGRADE all your pawns to queens.",
+        "UPGRADE all your pawns to queens.",
+        "UPGRADE all your pawns to queens."
+      ],
+      "effects": [
+        "UPGRADE all your pawns to queens.",
+        "UPGRADE all your pawns to queens.",
+        "UPGRADE all your pawns to queens.",
+        "UPGRADE all your pawns to queens."
+      ],
+      "costs": [
+        55,
+        44,
+        33,
+        22
+      ],
+      "spawn": "3 pawns. After 2 turns: queens, LIFE 2.",
+      "src": "cards/prophecy.webp",
+      "source": "editions/noir/project/godot/resources/cards/prophecy.tres",
+      "source_sha256": "add230a59a70425a1753891a7ab9f96e2f0232f56b055e7d35d2dd860a907f5b"
+    },
+    {
+      "id": "armageddon",
+      "title": "Armageddon",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "DESTROY 3×3. Leave FIRE.",
+        "DESTROY 3×3. Leave FIRE.",
+        "DESTROY 3×3. Leave FIRE.",
+        "DESTROY 3×3. Leave FIRE."
+      ],
+      "effects": [
+        "DESTROY 3×3. Leave FIRE.",
+        "DESTROY 3×3. Leave FIRE.",
+        "DESTROY 3×3. Leave FIRE.",
+        "DESTROY 3×3. Leave FIRE."
+      ],
+      "costs": [
+        30,
+        24,
+        18,
+        12
+      ],
+      "spawn": "1 rook, LIFE 2. Adjacent FIRE through next turn.",
+      "src": "cards/armageddon.webp",
+      "source": "editions/noir/project/godot/resources/cards/armageddon.tres",
+      "source_sha256": "ea500127aae1da71262a845c0ab1594999caae51fee1e57e8561664a9375eec8"
+    },
+    {
+      "id": "thedramatic",
+      "title": "TheDramatic",
+      "category": "power",
+      "rarity": "rare",
+      "tiers": [
+        "When captured: DESTROY captor.",
+        "When captured: DESTROY captor.",
+        "When captured: DESTROY captor.",
+        "When captured: DESTROY captor."
+      ],
+      "effects": [
+        "When captured: DESTROY captor.",
+        "When captured: DESTROY captor.",
+        "When captured: DESTROY captor.",
+        "When captured: DESTROY captor."
+      ],
+      "costs": [
+        20,
+        16,
+        12,
+        8
+      ],
+      "spawn": "",
+      "src": "cards/thedramatic.webp",
+      "source": "editions/noir/project/godot/resources/cards/thedramatic.tres",
+      "source_sha256": "5bb8923ed7bc97d1301d6db98368250314ebe31e69f26ffd146584d144511e83"
+    },
+    {
+      "id": "capitalism",
+      "title": "Capitalism",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "Win instantly.",
+        "Win instantly.",
+        "Win instantly.",
+        "Win instantly."
+      ],
+      "effects": [
+        "Win instantly.",
+        "Win instantly.",
+        "Win instantly.",
+        "Win instantly."
+      ],
+      "costs": [
+        200,
+        170,
+        150,
+        120
+      ],
+      "spawn": "1 queen + 2 rooks + 2 bishops + 2 knights. LIFE 2.",
+      "src": "cards/capitalism.webp",
+      "source": "editions/noir/project/godot/resources/cards/capitalism.tres",
+      "source_sha256": "8f4d2737a66a5a8269b4661f6908895c5fd65f801cd9700067c9530a79ca51b6"
+    },
+    {
+      "id": "plague",
+      "title": "Plague",
+      "category": "power",
+      "rarity": "legendary",
+      "tiers": [
+        "Each turn: 25% to DESTROY one random enemy.",
+        "Each turn: DESTROY up to 1 random enemies.",
+        "Each turn: DESTROY up to 2 random enemies.",
+        "Each turn: DESTROY up to 3 random enemies."
+      ],
+      "effects": [
+        "Each turn: 25% to DESTROY one random enemy.",
+        "Each turn: DESTROY up to 1 random enemies.",
+        "Each turn: DESTROY up to 2 random enemies.",
+        "Each turn: DESTROY up to 3 random enemies."
+      ],
+      "costs": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "spawn": "",
+      "src": "cards/plague.webp",
+      "source": "editions/noir/project/godot/resources/cards/plague.tres",
+      "source_sha256": "43a3aac8d35ab5e4f3b36a07410437cdcca1a7b685cffa959379375f91d5d00e"
+    },
+    {
+      "id": "solo",
+      "title": "Solo",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Only your king remains? Win instantly.",
+        "Only your king remains? Win instantly.",
+        "Only your king remains? Win instantly.",
+        "Only your king remains? Win instantly."
+      ],
+      "effects": [
+        "Only your king remains? Win instantly.",
+        "Only your king remains? Win instantly.",
+        "Only your king remains? Win instantly.",
+        "Only your king remains? Win instantly."
+      ],
+      "costs": [
+        20,
+        16,
+        12,
+        8
+      ],
+      "spawn": "1 queen. LIFE 2; king alone: LIFE 4.",
+      "src": "cards/solo.webp",
+      "source": "editions/noir/project/godot/resources/cards/solo.tres",
+      "source_sha256": "2a6ad23a7af61f19275fbae851d8c86e65ad80929cef862cd92cf5d0b3ded496"
+    },
+    {
+      "id": "absoluteprotection",
+      "title": "AbsProtection",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "PROTECT your pieces for 1 enemy turns.",
+        "PROTECT your pieces for 2 enemy turns.",
+        "PROTECT your pieces for 3 enemy turns.",
+        "PROTECT your pieces for 4 enemy turns."
+      ],
+      "effects": [
+        "PROTECT your pieces for 1 enemy turns.",
+        "PROTECT your pieces for 2 enemy turns.",
+        "PROTECT your pieces for 3 enemy turns.",
+        "PROTECT your pieces for 4 enemy turns."
+      ],
+      "costs": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "spawn": "",
+      "src": "cards/absoluteprotection.webp",
+      "source": "editions/noir/project/godot/resources/cards/absoluteprotection.tres",
+      "source_sha256": "d7ae7b9c8fe7cc6a0551e787265f93a4bf06bea62ef8dd4eb9eaa6d8dc08e909"
+    },
+    {
+      "id": "timetraveler",
+      "title": "TimeTraveler",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Rewind board 3 turns.",
+        "Rewind board 3 turns.",
+        "Rewind board 3 turns.",
+        "Rewind board 3 turns."
+      ],
+      "effects": [
+        "Rewind board 3 turns.",
+        "Rewind board 3 turns.",
+        "Rewind board 3 turns.",
+        "Rewind board 3 turns."
+      ],
+      "costs": [
+        20,
+        16,
+        12,
+        8
+      ],
+      "spawn": "1 knight. Captured within 2 turns? Return once at birth tile.",
+      "src": "cards/timetraveler.webp",
+      "source": "editions/noir/project/godot/resources/cards/timetraveler.tres",
+      "source_sha256": "e97a92a74b7197f42f31ca29008d67abab86a2d24e1b3a74f218e898fec62015"
+    },
+    {
+      "id": "extrablood",
+      "title": "ExtraBlood",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "Capture MONEY ×2.",
+        "Capture MONEY ×2.5.",
+        "Capture MONEY ×3.",
+        "Capture MONEY ×4."
+      ],
+      "effects": [
+        "Capture MONEY ×2.",
+        "Capture MONEY ×2.5.",
+        "Capture MONEY ×3.",
+        "Capture MONEY ×4."
+      ],
+      "costs": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "spawn": "",
+      "src": "cards/extrablood.webp",
+      "source": "editions/noir/project/godot/resources/cards/extrablood.tres",
+      "source_sha256": "361793f0a8c266707d9509b48aa58b28104f3add444600a4524188926eafa7b6"
+    },
+    {
+      "id": "traveler",
+      "title": "Traveler",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "Double tile-travel MONEY. Lasts this battle.",
+        "Double tile-travel MONEY. Lasts this battle.",
+        "Double tile-travel MONEY. Lasts this battle.",
+        "Double tile-travel MONEY. Lasts this battle."
+      ],
+      "effects": [
+        "Double tile-travel MONEY. Lasts this battle.",
+        "Double tile-travel MONEY. Lasts this battle.",
+        "Double tile-travel MONEY. Lasts this battle.",
+        "Double tile-travel MONEY. Lasts this battle."
+      ],
+      "costs": [
+        15,
+        12,
+        9,
+        6
+      ],
+      "spawn": "",
+      "src": "cards/traveler.webp",
+      "source": "editions/noir/project/godot/resources/cards/traveler.tres",
+      "source_sha256": "b8e0f2f4597b09d8fc52dff7ff4a5d204b83597d814050536a6a36903b3807e9"
+    },
+    {
+      "id": "chrisma",
+      "title": "Chrisma",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "CONVERT enemies next to your king.",
+        "CONVERT enemies next to your king.",
+        "CONVERT enemies next to your king.",
+        "CONVERT enemies next to your king."
+      ],
+      "effects": [
+        "CONVERT enemies next to your king.",
+        "CONVERT enemies next to your king.",
+        "CONVERT enemies next to your king.",
+        "CONVERT enemies next to your king."
+      ],
+      "costs": [
+        15,
+        12,
+        9,
+        6
+      ],
+      "spawn": "1 bishop. CONVERT adjacent pawn after enemy turn if still near.",
+      "src": "cards/chrisma.webp",
+      "source": "editions/noir/project/godot/resources/cards/chrisma.tres",
+      "source_sha256": "8d1b1b871927bdc0642e5b84921b7d5dc2e618329c5fd7296dc5d700cbfbb7cb"
+    },
+    {
+      "id": "inzone",
+      "title": "InZone",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "Chain 5 captures. Then DESTROY attacker.",
+        "Chain 5 captures. Then DESTROY attacker.",
+        "Chain 5 captures. Then DESTROY attacker.",
+        "Chain 5 captures. Then DESTROY attacker."
+      ],
+      "effects": [
+        "Chain 5 captures. Then DESTROY attacker.",
+        "Chain 5 captures. Then DESTROY attacker.",
+        "Chain 5 captures. Then DESTROY attacker.",
+        "Chain 5 captures. Then DESTROY attacker."
+      ],
+      "costs": [
+        30,
+        24,
+        18,
+        12
+      ],
+      "spawn": "1 rook. Chain 3 captures; pay 1 MOVE. EXPIRE this turn.",
+      "src": "cards/inzone.webp",
+      "source": "editions/noir/project/godot/resources/cards/inzone.tres",
+      "source_sha256": "7f5df2c4f347f769377173599f66550fdd54dc5f29cc318f0dad936027c31ddf"
+    },
+    {
+      "id": "nope",
+      "title": "Nope",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Cancel enemy’s last card. In CHECK: DESTROY checker.",
+        "Cancel enemy’s last card. In CHECK: DESTROY checker.",
+        "Cancel enemy’s last card. In CHECK: DESTROY checker.",
+        "Cancel enemy’s last card. In CHECK: DESTROY checker."
+      ],
+      "effects": [
+        "Cancel enemy’s last card. In CHECK: DESTROY checker.",
+        "Cancel enemy’s last card. In CHECK: DESTROY checker.",
+        "Cancel enemy’s last card. In CHECK: DESTROY checker.",
+        "Cancel enemy’s last card. In CHECK: DESTROY checker."
+      ],
+      "costs": [
+        20,
+        16,
+        12,
+        8
+      ],
+      "spawn": "1 pawn, LIFE 2. Block CHECK: +1 pawn.",
+      "src": "cards/nope.webp",
+      "source": "editions/noir/project/godot/resources/cards/nope.tres",
+      "source_sha256": "2b4de72463655e1bcb7267826a5d542d29f5e6341009b3924b8b52ce18fac941"
+    },
+    {
+      "id": "communism",
+      "title": "Communism",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Split MONEY equally between players.",
+        "Split MONEY equally between players.",
+        "Split MONEY equally between players.",
+        "Split MONEY equally between players."
+      ],
+      "effects": [
+        "Split MONEY equally between players.",
+        "Split MONEY equally between players.",
+        "Split MONEY equally between players.",
+        "Split MONEY equally between players."
+      ],
+      "costs": [
+        20,
+        16,
+        12,
+        8
+      ],
+      "spawn": "4 friendly + 4 mirrored enemy pawns.",
+      "src": "cards/communism.webp",
+      "source": "editions/noir/project/godot/resources/cards/communism.tres",
+      "source_sha256": "cff736cdbe888f0b8ee35ec8a00757e4e9e15e03059343e2edd997f7578e8dc3"
+    },
+    {
+      "id": "gambit",
+      "title": "Gambit",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "DESTROY chosen allies. MONEY: double their value.",
+        "DESTROY chosen allies. MONEY: double their value.",
+        "DESTROY chosen allies. MONEY: double their value.",
+        "DESTROY chosen allies. MONEY: double their value."
+      ],
+      "effects": [
+        "DESTROY chosen allies. MONEY: double their value.",
+        "DESTROY chosen allies. MONEY: double their value.",
+        "DESTROY chosen allies. MONEY: double their value.",
+        "DESTROY chosen allies. MONEY: double their value."
+      ],
+      "costs": [
+        10,
+        8,
+        6,
+        4
+      ],
+      "spawn": "1 knight, LIFE 2. Next turn: pay 5 MONEY or EXPIRE.",
+      "src": "cards/gambit.webp",
+      "source": "editions/noir/project/godot/resources/cards/gambit.tres",
+      "source_sha256": "f34a418752d678f088a367f13c4de44187754a52ae89aaddb0457bbc1463763a"
+    },
+    {
+      "id": "propaganda",
+      "title": "Propaganda",
+      "category": "power",
+      "rarity": "rare",
+      "tiers": [
+        "Each turn: 25% to CONVERT an enemy.",
+        "Each turn: 50% to CONVERT an enemy.",
+        "Each turn: 75% to CONVERT an enemy.",
+        "Each turn: 95% to CONVERT an enemy."
+      ],
+      "effects": [
+        "Each turn: 25% to CONVERT an enemy.",
+        "Each turn: 50% to CONVERT an enemy.",
+        "Each turn: 75% to CONVERT an enemy.",
+        "Each turn: 95% to CONVERT an enemy."
+      ],
+      "costs": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "spawn": "",
+      "src": "cards/propaganda.webp",
+      "source": "editions/noir/project/godot/resources/cards/propaganda.tres",
+      "source_sha256": "7aa8a9be7f3fd8c2a6b1569bbd633516655198deb50de5ae7459475661323fcb"
+    },
+    {
+      "id": "ifeelsafe",
+      "title": "I Feel Safe",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "Turn end: MONEY +0 per king neighbor.",
+        "Turn end: MONEY +3 per king neighbor.",
+        "Turn end: MONEY +6 per king neighbor.",
+        "Turn end: MONEY +9 per king neighbor."
+      ],
+      "effects": [
+        "Turn end: MONEY +0 per king neighbor.",
+        "Turn end: MONEY +3 per king neighbor.",
+        "Turn end: MONEY +6 per king neighbor.",
+        "Turn end: MONEY +9 per king neighbor."
+      ],
+      "costs": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "spawn": "",
+      "src": "cards/ifeelsafe.webp",
+      "source": "editions/noir/project/godot/resources/cards/ifeelsafe.tres",
+      "source_sha256": "6473aad63152d25502b67937140ae07723d9696a1356f9df51488c22758169f9"
+    },
+    {
+      "id": "iguess",
+      "title": "I Guess",
+      "category": "power",
+      "rarity": "rare",
+      "tiers": [
+        "MOVE +2 each turn.",
+        "MOVE +3 each turn.",
+        "MOVE +4 each turn.",
+        "MOVE +5 each turn."
+      ],
+      "effects": [
+        "MOVE +2 each turn.",
+        "MOVE +3 each turn.",
+        "MOVE +4 each turn.",
+        "MOVE +5 each turn."
+      ],
+      "costs": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "spawn": "",
+      "src": "cards/iguess.webp",
+      "source": "editions/noir/project/godot/resources/cards/iguess.tres",
+      "source_sha256": "de99c9de15d2462326878dbbb4321d2d4c1eb5702976d0825f8cddd22eafc38c"
+    },
+    {
+      "id": "gravitystorm",
+      "title": "Gravity Storm",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "MOVE all pieces toward target until blocked.",
+        "MOVE all pieces toward target until blocked.",
+        "MOVE all pieces toward target until blocked.",
+        "MOVE all pieces toward target until blocked."
+      ],
+      "effects": [
+        "MOVE all pieces toward target until blocked.",
+        "MOVE all pieces toward target until blocked.",
+        "MOVE all pieces toward target until blocked.",
+        "MOVE all pieces toward target until blocked."
+      ],
+      "costs": [
+        30,
+        24,
+        18,
+        12
+      ],
+      "spawn": "1 rook, LIFE 3. Pull nearby non-kings 1 tile.",
+      "src": "cards/gravitystorm.webp",
+      "source": "editions/noir/project/godot/resources/cards/gravitystorm.tres",
+      "source_sha256": "6a9ee8d0d2f1c68098ad7f29618e3a83f3f4964f7d695f5ed62bdf76ac338e5d"
+    },
+    {
+      "id": "earthquake",
+      "title": "Earthquake",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "MOVE all pieces 1 row home. Collisions DESTROY.",
+        "MOVE all pieces 1 row home. Collisions DESTROY.",
+        "MOVE all pieces 1 row home. Collisions DESTROY.",
+        "MOVE all pieces 1 row home. Collisions DESTROY."
+      ],
+      "effects": [
+        "MOVE all pieces 1 row home. Collisions DESTROY.",
+        "MOVE all pieces 1 row home. Collisions DESTROY.",
+        "MOVE all pieces 1 row home. Collisions DESTROY.",
+        "MOVE all pieces 1 row home. Collisions DESTROY."
+      ],
+      "costs": [
+        25,
+        20,
+        15,
+        10
+      ],
+      "spawn": "2 rooks. Block tile between them through next turn.",
+      "src": "cards/earthquake.webp",
+      "source": "editions/noir/project/godot/resources/cards/earthquake.tres",
+      "source_sha256": "f134eea6cfa51678a22da09b6864e91f0be83ba32558d88a3a84d90336a4c0ed"
+    },
+    {
+      "id": "mirrormatch",
+      "title": "Mirror Match",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Copy enemy’s last card. FREE.",
+        "Copy enemy’s last card. FREE.",
+        "Copy enemy’s last card. FREE.",
+        "Copy enemy’s last card. FREE."
+      ],
+      "effects": [
+        "Copy enemy’s last card. FREE.",
+        "Copy enemy’s last card. FREE.",
+        "Copy enemy’s last card. FREE.",
+        "Copy enemy’s last card. FREE."
+      ],
+      "costs": [
+        20,
+        16,
+        12,
+        8
+      ],
+      "spawn": "Copy enemy’s last spawned type. Default: rook.",
+      "src": "cards/mirrormatch.webp",
+      "source": "editions/noir/project/godot/resources/cards/mirrormatch.tres",
+      "source_sha256": "014ecf6de8f1116b6006d00cc2355903bf3e8a7cdf030c0aa1da369b8ad20fbb"
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance",
+      "category": "power",
+      "rarity": "common",
+      "tiers": [
+        "First loss each turn: MONEY ×2 victim value.",
+        "First loss each turn: MONEY ×2.5 victim value.",
+        "First loss each turn: MONEY ×3 victim value.",
+        "First loss each turn: MONEY ×4 victim value."
+      ],
+      "effects": [
+        "First loss each turn: MONEY ×2 victim value.",
+        "First loss each turn: MONEY ×2.5 victim value.",
+        "First loss each turn: MONEY ×3 victim value.",
+        "First loss each turn: MONEY ×4 victim value."
+      ],
+      "costs": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "spawn": "",
+      "src": "cards/insurance.webp",
+      "source": "editions/noir/project/godot/resources/cards/insurance.tres",
+      "source_sha256": "82ab1b8cfa73ce7ad60c7c60ea3730906c66db4c8f8975af5a6713979ea1ce63"
+    },
+    {
+      "id": "shuffleup",
+      "title": "Shuffle Up",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "MOVE all non-kings to random tiles.",
+        "MOVE all non-kings to random tiles.",
+        "MOVE all non-kings to random tiles.",
+        "MOVE all non-kings to random tiles."
+      ],
+      "effects": [
+        "MOVE all non-kings to random tiles.",
+        "MOVE all non-kings to random tiles.",
+        "MOVE all non-kings to random tiles.",
+        "MOVE all non-kings to random tiles."
+      ],
+      "costs": [
+        35,
+        28,
+        21,
+        14
+      ],
+      "spawn": "1 knight + 1 bishop + 1 rook. Random formation.",
+      "src": "cards/shuffleup.webp",
+      "source": "editions/noir/project/godot/resources/cards/shuffleup.tres",
+      "source_sha256": "185fc51ad6043095b1d1375600eed7c1cf19d152de4459df05adc5b1c263baff"
+    },
+    {
+      "id": "possession",
+      "title": "Possession",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Control the enemy’s next turn.",
+        "Control the enemy’s next turn.",
+        "Control the enemy’s next turn.",
+        "Control the enemy’s next turn."
+      ],
+      "effects": [
+        "Control the enemy’s next turn.",
+        "Control the enemy’s next turn.",
+        "Control the enemy’s next turn.",
+        "Control the enemy’s next turn."
+      ],
+      "costs": [
+        25,
+        20,
+        15,
+        10
+      ],
+      "spawn": "Copy nearest enemy non-king. EXPIRE 2 turns.",
+      "src": "cards/possession.webp",
+      "source": "editions/noir/project/godot/resources/cards/possession.tres",
+      "source_sha256": "aaa7ed3eae6305f7d0547d23359d8fc3bc6c65ce1b505de2901bb852121c21b2"
+    },
+    {
+      "id": "hotpotato",
+      "title": "Hot Potato",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "Random enemy: 2×2 bomb. 2 turns.",
+        "Random enemy: 2×2 bomb. 2 turns.",
+        "Random enemy: 2×2 bomb. 2 turns.",
+        "Random enemy: 2×2 bomb. 2 turns."
+      ],
+      "effects": [
+        "Random enemy: 2×2 bomb. 2 turns.",
+        "Random enemy: 2×2 bomb. 2 turns.",
+        "Random enemy: 2×2 bomb. 2 turns.",
+        "Random enemy: 2×2 bomb. 2 turns."
+      ],
+      "costs": [
+        15,
+        12,
+        9,
+        6
+      ],
+      "spawn": "1 pawn. 2×2 bomb in 2 turns. Captor inherits fuse.",
+      "src": "cards/hotpotato.webp",
+      "source": "editions/noir/project/godot/resources/cards/hotpotato.tres",
+      "source_sha256": "38526f44cbe817a3a22991b354baf513c6a4dcfc7499cb05edaee3a5da80d698"
+    },
+    {
+      "id": "pandorashand",
+      "title": "Pandora's Hand",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Replace hand with random cards. Play 1 FREE.",
+        "Replace hand with random cards. Play 1 FREE.",
+        "Replace hand with random cards. Play 1 FREE.",
+        "Replace hand with random cards. Play 1 FREE."
+      ],
+      "effects": [
+        "Replace hand with random cards. Play 1 FREE.",
+        "Replace hand with random cards. Play 1 FREE.",
+        "Replace hand with random cards. Play 1 FREE.",
+        "Replace hand with random cards. Play 1 FREE."
+      ],
+      "costs": [
+        15,
+        12,
+        9,
+        6
+      ],
+      "spawn": "3 mystery pawns/knights/bishops. Total value ≤5.",
+      "src": "cards/pandorashand.webp",
+      "source": "editions/noir/project/godot/resources/cards/pandorashand.tres",
+      "source_sha256": "80a07e29adf004ce169a671baba2d042c69e54eeaf6cf1cc03aed56e3e24bdd2"
+    },
+    {
+      "id": "hydra",
+      "title": "Hydra",
+      "category": "power",
+      "rarity": "rare",
+      "tiers": [
+        "Ally captured: SPAWN up to 2 nearby pawns.",
+        "Ally captured: SPAWN up to 3 nearby pawns.",
+        "Ally captured: SPAWN up to 4 nearby pawns.",
+        "Ally captured: SPAWN up to 5 nearby pawns."
+      ],
+      "effects": [
+        "Ally captured: SPAWN up to 2 nearby pawns.",
+        "Ally captured: SPAWN up to 3 nearby pawns.",
+        "Ally captured: SPAWN up to 4 nearby pawns.",
+        "Ally captured: SPAWN up to 5 nearby pawns."
+      ],
+      "costs": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "spawn": "",
+      "src": "cards/hydra.webp",
+      "source": "editions/noir/project/godot/resources/cards/hydra.tres",
+      "source_sha256": "e29c0ebd2f3b5709500a55a28ceda14fa48a8eb76d40b8843a5efdc5c79654f4"
+    },
+    {
+      "id": "zeussayshi",
+      "title": "Zeus Says Hi",
+      "category": "power",
+      "rarity": "legendary",
+      "tiers": [
+        "Each turn: 1 random lightning strikes. Kings can die.",
+        "Each turn: 1 random lightning strikes. Kings can die.",
+        "Each turn: 2 random lightning strikes. Kings can die.",
+        "Each turn: 3 random lightning strikes. Kings can die."
+      ],
+      "effects": [
+        "Each turn: 1 random lightning strikes. Kings can die.",
+        "Each turn: 1 random lightning strikes. Kings can die.",
+        "Each turn: 2 random lightning strikes. Kings can die.",
+        "Each turn: 3 random lightning strikes. Kings can die."
+      ],
+      "costs": [
+        40,
+        32,
+        32,
+        32
+      ],
+      "spawn": "",
+      "src": "cards/zeussayshi.webp",
+      "source": "editions/noir/project/godot/resources/cards/zeussayshi.tres",
+      "source_sha256": "a46d19fb0263945492e65d056a0cef61dfca1b6ef325d8aee2f54c44c4c66f0b"
+    },
+    {
+      "id": "clones",
+      "title": "Clones",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "DESTROY non-king/queen. SPAWN copies on its legal moves.",
+        "DESTROY non-king/queen. SPAWN copies on its legal moves.",
+        "DESTROY non-king/queen. SPAWN copies on its legal moves.",
+        "DESTROY non-king/queen. SPAWN copies on its legal moves."
+      ],
+      "effects": [
+        "DESTROY non-king/queen. SPAWN copies on its legal moves.",
+        "DESTROY non-king/queen. SPAWN copies on its legal moves.",
+        "DESTROY non-king/queen. SPAWN copies on its legal moves.",
+        "DESTROY non-king/queen. SPAWN copies on its legal moves."
+      ],
+      "costs": [
+        60,
+        48,
+        36,
+        24
+      ],
+      "spawn": "6 copies of nearest allied knight/bishop/rook.",
+      "src": "cards/clones.webp",
+      "source": "editions/noir/project/godot/resources/cards/clones.tres",
+      "source_sha256": "6e94bd08fb5a55aba6eaf53c8be0f9c29d6728c638be7e11e86463b4e400c7b0"
+    },
+    {
+      "id": "gigantify",
+      "title": "Gigantify",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.",
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.",
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.",
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE."
+      ],
+      "effects": [
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.",
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.",
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.",
+        "Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE."
+      ],
+      "costs": [
+        40,
+        32,
+        24,
+        16
+      ],
+      "spawn": "1 giant rook, 2×2. LIFE 4.",
+      "src": "cards/gigantify.webp",
+      "source": "editions/noir/project/godot/resources/cards/gigantify.tres",
+      "source_sha256": "c5212bed6cb72df6eae7f76af0da837c4d3dbec68dd4459beb535dad33791363"
+    },
+    {
+      "id": "phantom",
+      "title": "Phantom",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns.",
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns.",
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns.",
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns."
+      ],
+      "effects": [
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns.",
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns.",
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns.",
+        "SPAWN 2 adjacent copies. EXPIRE 4 turns."
+      ],
+      "costs": [
+        30,
+        24,
+        18,
+        12
+      ],
+      "spawn": "3 GHOST bishops. EXPIRE 3 turns.",
+      "src": "cards/phantom.webp",
+      "source": "editions/noir/project/godot/resources/cards/phantom.tres",
+      "source_sha256": "24605115edf40efa0ea77946c752909f067d6474b6ffed8a0120caff501b520c"
+    },
+    {
+      "id": "nottoday",
+      "title": "Not Today",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "In CHECK: DESTROY checkers. MOVE king to safety.",
+        "In CHECK: DESTROY checkers. MOVE king to safety.",
+        "In CHECK: DESTROY checkers. MOVE king to safety.",
+        "In CHECK: DESTROY checkers. MOVE king to safety."
+      ],
+      "effects": [
+        "In CHECK: DESTROY checkers. MOVE king to safety.",
+        "In CHECK: DESTROY checkers. MOVE king to safety.",
+        "In CHECK: DESTROY checkers. MOVE king to safety.",
+        "In CHECK: DESTROY checkers. MOVE king to safety."
+      ],
+      "costs": [
+        35,
+        28,
+        21,
+        14
+      ],
+      "spawn": "In CHECK: 1 blocking rook, LIFE 2. PROTECT through enemy turn.",
+      "src": "cards/nottoday.webp",
+      "source": "editions/noir/project/godot/resources/cards/nottoday.tres",
+      "source_sha256": "d461d8ccfc6b2e310d5b4083b439339b742d1b6fa89a5f1ed37851f6904f9bb4"
+    },
+    {
+      "id": "claustrophobic",
+      "title": "Claustrophobic",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "SPAWN mirrored random armies for both sides.",
+        "SPAWN mirrored random armies for both sides.",
+        "SPAWN mirrored random armies for both sides.",
+        "SPAWN mirrored random armies for both sides."
+      ],
+      "effects": [
+        "SPAWN mirrored random armies for both sides.",
+        "SPAWN mirrored random armies for both sides.",
+        "SPAWN mirrored random armies for both sides.",
+        "SPAWN mirrored random armies for both sides."
+      ],
+      "costs": [
+        40,
+        32,
+        24,
+        16
+      ],
+      "spawn": "8 pawns. Hollow 3×3 ring.",
+      "src": "cards/claustrophobic.webp",
+      "source": "editions/noir/project/godot/resources/cards/claustrophobic.tres",
+      "source_sha256": "9551c8b1d8172928ea7ae3bad38e20f5fe0503bab8848d8026c24cb9418a1d83"
+    },
+    {
+      "id": "blindprotection",
+      "title": "Blind Protection",
+      "category": "power",
+      "rarity": "common",
+      "tiers": [
+        "Turn end: 25% to PROTECT one random ally.",
+        "Turn end: PROTECT up to 1 random allies.",
+        "Turn end: PROTECT up to 2 random allies.",
+        "Turn end: PROTECT up to 3 random allies."
+      ],
+      "effects": [
+        "Turn end: 25% to PROTECT one random ally.",
+        "Turn end: PROTECT up to 1 random allies.",
+        "Turn end: PROTECT up to 2 random allies.",
+        "Turn end: PROTECT up to 3 random allies."
+      ],
+      "costs": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "spawn": "",
+      "src": "cards/blindprotection.webp",
+      "source": "editions/noir/project/godot/resources/cards/blindprotection.tres",
+      "source_sha256": "d7a86fa4ead4203121741e16c826b93366420945dec838338ce051c3866fa3b6"
+    },
+    {
+      "id": "necromancy",
+      "title": "Necromancy",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "SPAWN random army worth half your MONEY.",
+        "SPAWN random army worth half your MONEY.",
+        "SPAWN random army worth half your MONEY.",
+        "SPAWN random army worth half your MONEY."
+      ],
+      "effects": [
+        "SPAWN random army worth half your MONEY.",
+        "SPAWN random army worth half your MONEY.",
+        "SPAWN random army worth half your MONEY.",
+        "SPAWN random army worth half your MONEY."
+      ],
+      "costs": [
+        10,
+        8,
+        6,
+        4
+      ],
+      "spawn": "Revive last unused casualty. Max rook value. LIFE 1.",
+      "src": "cards/necromancy.webp",
+      "source": "editions/noir/project/godot/resources/cards/necromancy.tres",
+      "source_sha256": "0cda45d83ea6178599134a12857dbc54ca0c86d8ad955340a2cc2400f710d901"
+    },
+    {
+      "id": "assassin",
+      "title": "Assassin",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "DESTROY random enemy on its back row.",
+        "DESTROY random enemy on its back row.",
+        "DESTROY random enemy on its back row.",
+        "DESTROY random enemy on its back row."
+      ],
+      "effects": [
+        "DESTROY random enemy on its back row.",
+        "DESTROY random enemy on its back row.",
+        "DESTROY random enemy on its back row.",
+        "DESTROY random enemy on its back row."
+      ],
+      "costs": [
+        15,
+        12,
+        9,
+        6
+      ],
+      "spawn": "1 knight in enemy half. EXPIRE after capture or 2 turns.",
+      "src": "cards/assassin.webp",
+      "source": "editions/noir/project/godot/resources/cards/assassin.tres",
+      "source_sha256": "07350c005667bd1c7fce0bb7ec306b5199d84a945c0fa7da5b4d05623f403736"
+    },
+    {
+      "id": "glitch",
+      "title": "Glitch",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.",
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.",
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.",
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check."
+      ],
+      "effects": [
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.",
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.",
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.",
+        "CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check."
+      ],
+      "costs": [
+        30,
+        24,
+        18,
+        12
+      ],
+      "spawn": "One Glitch, LIFE 1. Teleport; random capture power; 50% capture reversal.",
+      "src": "cards/glitch.webp",
+      "source": "editions/noir/project/godot/resources/cards/glitch.tres",
+      "source_sha256": "e7b034c375ec6f70433b0cff18ff4e0d8e00cf947711972c19bfca3351d43319"
+    },
+    {
+      "id": "autonomy",
+      "title": "Autonomy",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.",
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.",
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.",
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army."
+      ],
+      "effects": [
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.",
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.",
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.",
+        "One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army."
+      ],
+      "costs": [
+        28,
+        23,
+        17,
+        12
+      ],
+      "spawn": "One ordinary knight.",
+      "src": "cards/autonomy.webp",
+      "source": "editions/noir/project/godot/resources/cards/autonomy.tres",
+      "source_sha256": "cb74574756e375d6801731ef00bb70a0167954324c8bf0ed91d19f5949f4daeb"
+    },
+    {
+      "id": "fortheking",
+      "title": "For the King!",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.",
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.",
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.",
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join."
+      ],
+      "effects": [
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.",
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.",
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.",
+        "Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join."
+      ],
+      "costs": [
+        45,
+        36,
+        27,
+        18
+      ],
+      "spawn": "One ordinary rook.",
+      "src": "cards/fortheking.webp",
+      "source": "editions/noir/project/godot/resources/cards/fortheking.tres",
+      "source_sha256": "56594308160ed28d71b59c68c3fcae9d0e283119a93060f085e368eebf14bc25"
+    },
+    {
+      "id": "yinandyang",
+      "title": "Yin and Yang",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.",
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.",
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.",
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike."
+      ],
+      "effects": [
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.",
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.",
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.",
+        "50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike."
+      ],
+      "costs": [
+        32,
+        26,
+        20,
+        13
+      ],
+      "spawn": "One ordinary bishop.",
+      "src": "cards/yinandyang.webp",
+      "source": "editions/noir/project/godot/resources/cards/yinandyang.tres",
+      "source_sha256": "67992b5348320936e6637f13ccf73b612a19bded6fa327471fcc52c3b9c98002"
+    },
+    {
+      "id": "extralife",
+      "title": "Extra Life",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.",
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.",
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.",
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel."
+      ],
+      "effects": [
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.",
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.",
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.",
+        "Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel."
+      ],
+      "costs": [
+        30,
+        24,
+        18,
+        12
+      ],
+      "spawn": "One ordinary pawn.",
+      "src": "cards/extralife.webp",
+      "source": "editions/noir/project/godot/resources/cards/extralife.tres",
+      "source_sha256": "e96cf5311adf4eb84dd1896193f51cd03b7167f91635f1fcedb6449ab7c3802c"
+    },
+    {
+      "id": "lovers",
+      "title": "Lovers",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.",
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.",
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.",
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked."
+      ],
+      "effects": [
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.",
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.",
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.",
+        "Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked."
+      ],
+      "costs": [
+        22,
+        18,
+        14,
+        9
+      ],
+      "spawn": "One ordinary bishop.",
+      "src": "cards/lovers.webp",
+      "source": "editions/noir/project/godot/resources/cards/lovers.tres",
+      "source_sha256": "0c1dfaedef600058d718a20c0182c57b442c948fc8afa972d52a921828832439"
+    },
+    {
+      "id": "encore",
+      "title": "Encore",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.",
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.",
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.",
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards."
+      ],
+      "effects": [
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.",
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.",
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.",
+        "Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards."
+      ],
+      "costs": [
+        10,
+        8,
+        6,
+        4
+      ],
+      "spawn": "One ordinary knight.",
+      "src": "cards/encore.webp",
+      "source": "editions/noir/project/godot/resources/cards/encore.tres",
+      "source_sha256": "07b8a914fe0b1258c9ffc5a403545f973c7210672154540ede295fd8aa86ca84"
+    },
+    {
+      "id": "sleightofhand",
+      "title": "Sleight of Hand",
+      "category": "action",
+      "rarity": "common",
+      "tiers": [
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.",
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.",
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.",
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance."
+      ],
+      "effects": [
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.",
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.",
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.",
+        "DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance."
+      ],
+      "costs": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "spawn": "One ordinary pawn.",
+      "src": "cards/sleightofhand.webp",
+      "source": "editions/noir/project/godot/resources/cards/sleightofhand.tres",
+      "source_sha256": "2f85c600b36c210d06c43dbd0b3b79436040a2ac75f5de0b30725fc2b2a3fee8"
+    },
+    {
+      "id": "salvage",
+      "title": "Salvage",
+      "category": "action",
+      "rarity": "common",
+      "tiers": [
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.",
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.",
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.",
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once."
+      ],
+      "effects": [
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.",
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.",
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.",
+        "Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once."
+      ],
+      "costs": [
+        12,
+        10,
+        8,
+        5
+      ],
+      "spawn": "One ordinary rook.",
+      "src": "cards/salvage.webp",
+      "source": "editions/noir/project/godot/resources/cards/salvage.tres",
+      "source_sha256": "8c19d59a5af1e35f9fd8ce7fa172a28c8b4ba25d1b87ade7d1025c621be630e5"
+    },
+    {
+      "id": "patronage",
+      "title": "Patronage",
+      "category": "action",
+      "rarity": "common",
+      "tiers": [
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.",
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.",
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.",
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack."
+      ],
+      "effects": [
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.",
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.",
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.",
+        "Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack."
+      ],
+      "costs": [
+        4,
+        4,
+        3,
+        2
+      ],
+      "spawn": "One ordinary queen.",
+      "src": "cards/patronage.webp",
+      "source": "editions/noir/project/godot/resources/cards/patronage.tres",
+      "source_sha256": "3ac073a2f97c100774643616fc12f4b61c50f1ff8a1a93aeaea8907c27445ca3"
+    },
+    {
+      "id": "inheritance",
+      "title": "Inheritance",
+      "category": "action",
+      "rarity": "uncommon",
+      "tiers": [
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.",
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.",
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.",
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer."
+      ],
+      "effects": [
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.",
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.",
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.",
+        "Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer."
+      ],
+      "costs": [
+        12,
+        10,
+        8,
+        5
+      ],
+      "spawn": "One ordinary bishop.",
+      "src": "cards/inheritance.webp",
+      "source": "editions/noir/project/godot/resources/cards/inheritance.tres",
+      "source_sha256": "13e4cf8d14c43c230b113baead09f2ee8b64323a033676be19c7d173bc815fb3"
+    },
+    {
+      "id": "rehearsal",
+      "title": "Rehearsal",
+      "category": "action",
+      "rarity": "common",
+      "tiers": [
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.",
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.",
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.",
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack."
+      ],
+      "effects": [
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.",
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.",
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.",
+        "Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack."
+      ],
+      "costs": [
+        8,
+        7,
+        5,
+        4
+      ],
+      "spawn": "One ordinary knight.",
+      "src": "cards/rehearsal.webp",
+      "source": "editions/noir/project/godot/resources/cards/rehearsal.tres",
+      "source_sha256": "43487bbd8992c10efbf8f5d2c9878e058e478a8fed74375b7c6785000d1065a1"
+    },
+    {
+      "id": "zoom",
+      "title": "Zoom",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Stop time for 3 seconds. Make unlimited legal moves while the enemy and animations freeze.",
+        "Stop time for 3.5 seconds. Make unlimited legal moves while the enemy and animations freeze.",
+        "Stop time for 4 seconds. Make unlimited legal moves while the enemy and animations freeze.",
+        "Stop time for 4.5 seconds. Make unlimited legal moves while the enemy and animations freeze."
+      ],
+      "effects": [
+        "Stop time for 3 seconds. Make unlimited legal moves while the enemy and animations freeze.",
+        "Stop time for 3.5 seconds. Make unlimited legal moves while the enemy and animations freeze.",
+        "Stop time for 4 seconds. Make unlimited legal moves while the enemy and animations freeze.",
+        "Stop time for 4.5 seconds. Make unlimited legal moves while the enemy and animations freeze."
+      ],
+      "costs": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "spawn": "",
+      "src": "cards/zoom.webp",
+      "source": "editions/noir/project/godot/resources/cards/zoom.tres",
+      "source_sha256": "9c25333fbc28e1f0002fb199f9b662e873b8b1170df17074584ccfb748ff25ce"
+    },
+    {
+      "id": "authority",
+      "title": "Authority",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "Add 50 percentage points to every Arcana for your next round. Capped at 100%.",
+        "Add 70 percentage points to every Arcana for your next round. Capped at 100%.",
+        "Add 100 percentage points to every Arcana for your next round. Capped at 100%.",
+        "Add 70 percentage points to every Arcana for your next two rounds. Capped at 100%."
+      ],
+      "effects": [
+        "Add 50 percentage points to every Arcana for your next round. Capped at 100%.",
+        "Add 70 percentage points to every Arcana for your next round. Capped at 100%.",
+        "Add 100 percentage points to every Arcana for your next round. Capped at 100%.",
+        "Add 70 percentage points to every Arcana for your next two rounds. Capped at 100%."
+      ],
+      "costs": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "spawn": "",
+      "src": "cards/authority.webp",
+      "source": "editions/noir/project/godot/resources/cards/authority.tres",
+      "source_sha256": "b243707dcc403bd26e94831691521c0ebb9479352b31ace6c54ed32558a2c598"
+    },
+    {
+      "id": "calm",
+      "title": "Calm",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Destroy all non-king pieces on both sides.",
+        "Destroy all non-king pieces on both sides.",
+        "Destroy all non-king pieces on both sides.",
+        "Destroy all non-king pieces on both sides."
+      ],
+      "effects": [
+        "Destroy all non-king pieces on both sides.",
+        "Destroy all non-king pieces on both sides.",
+        "Destroy all non-king pieces on both sides.",
+        "Destroy all non-king pieces on both sides."
+      ],
+      "costs": [
+        40,
+        35,
+        30,
+        25
+      ],
+      "spawn": "",
+      "src": "cards/calm.webp",
+      "source": "editions/noir/project/godot/resources/cards/calm.tres",
+      "source_sha256": "4ee1ee8e41a588c8a41434c5865a87faeedaf1c8daf6ba127f5b34416f81a2ff"
+    },
+    {
+      "id": "dominance",
+      "title": "Dominance",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "Checks at the end of your turn give +3 extra Ether.",
+        "Checks at the end of your turn give +4 extra Ether.",
+        "Checks at the end of your turn give +5 extra Ether.",
+        "Checks at the end of your turn give +6 extra Ether."
+      ],
+      "effects": [
+        "Checks at the end of your turn give +3 extra Ether.",
+        "Checks at the end of your turn give +4 extra Ether.",
+        "Checks at the end of your turn give +5 extra Ether.",
+        "Checks at the end of your turn give +6 extra Ether."
+      ],
+      "costs": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "spawn": "",
+      "src": "cards/dominance.webp",
+      "source": "editions/noir/project/godot/resources/cards/dominance.tres",
+      "source_sha256": "97c1a56c05f8cf04703e54161fb18521805a3906fe76e3c968ac87ab5f4f0c07"
+    },
+    {
+      "id": "copy",
+      "title": "Copy",
+      "category": "action",
+      "rarity": "legendary",
+      "tiers": [
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.",
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.",
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.",
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens."
+      ],
+      "effects": [
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.",
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.",
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.",
+        "Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens."
+      ],
+      "costs": [
+        40,
+        35,
+        30,
+        25
+      ],
+      "spawn": "",
+      "src": "cards/copy.webp",
+      "source": "editions/noir/project/godot/resources/cards/copy.tres",
+      "source_sha256": "b1e44c9f304c9e2432877ff478649c446c64b63fbaef973bb1fdf45a6ccce2ab"
+    },
+    {
+      "id": "sniper",
+      "title": "Sniper",
+      "category": "piece",
+      "rarity": "rare",
+      "tiers": [
+        "The bishop will come back when you need it the most.",
+        "The bishop will come back when you need it the most.",
+        "The bishop will come back when you need it the most.",
+        "The bishop will come back when you need it the most."
+      ],
+      "effects": [
+        "Reserve your bishop. It returns once to stop mate, intercept an attack on your king, queen or Glitch, or seal the enemy king's last escape.",
+        "Reserve your bishop. It returns once to stop mate, intercept an attack on your king, queen or Glitch, or seal the enemy king's last escape.",
+        "Reserve your bishop. It returns once to stop mate, intercept an attack on your king, queen or Glitch, or seal the enemy king's last escape.",
+        "Reserve your bishop. It returns once to stop mate, intercept an attack on your king, queen or Glitch, or seal the enemy king's last escape."
+      ],
+      "costs": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "spawn": "",
+      "src": "cards/sniper.webp",
+      "source": "editions/noir/project/godot/resources/cards/sniper.tres",
+      "source_sha256": "1c4defca3fa7f4122ee410fe5d7e2cb4bbb6db9373b559922a9ee068303439b5"
+    },
+    {
+      "id": "fasting",
+      "title": "Fasting",
+      "category": "power",
+      "rarity": "uncommon",
+      "tiers": [
+        "End of your turn: gain 1 × unused army capacity in money. Capacity minus current army power; rounded down.",
+        "End of your turn: gain 1.2 × unused army capacity in money. Capacity minus current army power; rounded down.",
+        "End of your turn: gain 1.5 × unused army capacity in money. Capacity minus current army power; rounded down.",
+        "End of your turn: gain 2 × unused army capacity in money. Capacity minus current army power; rounded down."
+      ],
+      "effects": [
+        "End of your turn: gain 1 × unused army capacity in money. Capacity minus current army power; rounded down.",
+        "End of your turn: gain 1.2 × unused army capacity in money. Capacity minus current army power; rounded down.",
+        "End of your turn: gain 1.5 × unused army capacity in money. Capacity minus current army power; rounded down.",
+        "End of your turn: gain 2 × unused army capacity in money. Capacity minus current army power; rounded down."
+      ],
+      "costs": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "spawn": "",
+      "src": "cards/fasting.webp",
+      "source": "editions/noir/project/godot/resources/cards/fasting.tres",
+      "source_sha256": "662c86cc5035e9e63bb3874a9fe578e66e1ed1ae847e73671098f29df1d1fce6"
+    },
+    {
+      "id": "eyeforaneye",
+      "title": "Eye for an Eye",
+      "category": "action",
+      "rarity": "rare",
+      "tiers": [
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.",
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.",
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.",
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts."
+      ],
+      "effects": [
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.",
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.",
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.",
+        "Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts."
+      ],
+      "costs": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "spawn": "",
+      "src": "cards/eyeforaneye.webp",
+      "source": "editions/noir/project/godot/resources/cards/eyeforaneye.tres",
+      "source_sha256": "de5cf07ac9f4c90df1f6bc3ad62aab49c81c6e8c4b93d915c4a7d31b63aa3a52"
+    },
+    {
+      "id": "arcana-fool",
+      "title": "The Fool",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "AUTO SELECT",
+      "tiers": [
+        "Roll a Glitch in your army, within capacity. Uses the higher of these odds and your traveler odds."
+      ],
+      "effects": [
+        "Roll a Glitch in your army, within capacity. Uses the higher of these odds and your traveler odds."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-fool.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-magician",
+      "title": "The Magician",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "AFTER YOU PLAY A CARD",
+      "tiers": [
+        "Refund the Ether spent playing or summoning a card."
+      ],
+      "effects": [
+        "Refund the Ether spent playing or summoning a card."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-magician.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-high_priestess",
+      "title": "The High Priestess",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Learn one random new Rift word for this run."
+      ],
+      "effects": [
+        "Learn one random new Rift word for this run."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-high_priestess.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-empress",
+      "title": "The Empress",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Your queens strike every enemy they currently attack, without using a move. Protection and hearts still apply."
+      ],
+      "effects": [
+        "Your queens strike every enemy they currently attack, without using a move. Protection and hearts still apply."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-empress.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-emperor",
+      "title": "The Emperor",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Your king gains one extra heart."
+      ],
+      "effects": [
+        "Your king gains one extra heart."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-emperor.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-hierophant",
+      "title": "The Hierophant",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Your entire army gains Absolute Protection until your next turn."
+      ],
+      "effects": [
+        "Your entire army gains Absolute Protection until your next turn."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-hierophant.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-lovers",
+      "title": "The Lovers",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "AFTER YOUR PIECE MOVES",
+      "tiers": [
+        "The moved piece gains an extra heart."
+      ],
+      "effects": [
+        "The moved piece gains an extra heart."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-lovers.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-chariot",
+      "title": "The Chariot",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Gain one random playable card with one free use."
+      ],
+      "effects": [
+        "Gain one random playable card with one free use."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-chariot.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-strength",
+      "title": "Strength",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "AFTER YOUR PIECE MOVES",
+      "tiers": [
+        "Upgrade the moved piece: pawn → knight → bishop → rook → queen."
+      ],
+      "effects": [
+        "Upgrade the moved piece: pawn → knight → bishop → rook → queen."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-strength.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-hermit",
+      "title": "The Hermit",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Double your battle Ether."
+      ],
+      "effects": [
+        "Double your battle Ether."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-hermit.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-wheel_of_fortune",
+      "title": "Wheel of Fortune",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Immediately resolve a Fate action on up to four non-king pieces, from either army."
+      ],
+      "effects": [
+        "Immediately resolve a Fate action on up to four non-king pieces, from either army."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-wheel_of_fortune.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-justice",
+      "title": "Justice",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START · BEHIND IN MATERIAL",
+      "tiers": [
+        "Gain 5 Ether and give your weakest non-king piece one heart."
+      ],
+      "effects": [
+        "Gain 5 Ether and give your weakest non-king piece one heart."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-justice.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-hanged_man",
+      "title": "The Hanged Man",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START · PAWN AVAILABLE",
+      "tiers": [
+        "Sacrifice one random pawn for two extra moves this turn."
+      ],
+      "effects": [
+        "Sacrifice one random pawn for two extra moves this turn."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-hanged_man.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-death",
+      "title": "Death",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "One random unprotected enemy non-king piece dies."
+      ],
+      "effects": [
+        "One random unprotected enemy non-king piece dies."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-death.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-temperance",
+      "title": "Temperance",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Gain 20 battle Ether."
+      ],
+      "effects": [
+        "Gain 20 battle Ether."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-temperance.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-devil",
+      "title": "The Devil",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Turn two random enemy non-king pieces gold. Each pays +15 Ether when you capture it."
+      ],
+      "effects": [
+        "Turn two random enemy non-king pieces gold. Each pays +15 Ether when you capture it."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-devil.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-tower",
+      "title": "The Tower",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "WHEN YOUR KING ENTERS CHECK",
+      "tiers": [
+        "Fill safe, empty tiles around your king with temporary rooks for one round."
+      ],
+      "effects": [
+        "Fill safe, empty tiles around your king with temporary rooks for one round."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-tower.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-star",
+      "title": "The Star",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Return one random discarded card to your hand."
+      ],
+      "effects": [
+        "Return one random discarded card to your hand."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-star.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-moon",
+      "title": "The Moon",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Shroud one random ally in protection until your next turn."
+      ],
+      "effects": [
+        "Shroud one random ally in protection until your next turn."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-moon.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-sun",
+      "title": "The Sun",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Draw two cards and gain 5 Ether."
+      ],
+      "effects": [
+        "Draw two cards and gain 5 Ether."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-sun.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-judgement",
+      "title": "Judgement",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Revive one fallen non-king piece on an empty home tile with one heart."
+      ],
+      "effects": [
+        "Revive one fallen non-king piece on an empty home tile with one heart."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-judgement.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    },
+    {
+      "id": "arcana-world",
+      "title": "The World",
+      "category": "arcana",
+      "rarity": "",
+      "trigger": "YOUR ROUND START",
+      "tiers": [
+        "Gain one extra move this turn and draw one card."
+      ],
+      "effects": [
+        "Gain one extra move this turn and draw one card."
+      ],
+      "costs": [],
+      "spawn": "",
+      "src": "cards/arcana-world.webp",
+      "source": "editions/noir/project/godot/scripts/rules/arcana_rules.gd",
+      "source_sha256": "2e52157ffdf89613f15032224e71dc28b7d62f31ed964d72b93d5e8ab544388c"
+    }
+  ],
+  "logo_source": "project/godot/resources/noir-edition/logo.png",
+  "logo_sha256": "83332f500045f02d4bc8d9052b4f55897ee265d7ed82fc29527fae505732b9c2"
 }
