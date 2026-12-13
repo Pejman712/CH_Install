@@ -111,7 +111,7 @@
     });
     dialog.addEventListener('close', () => {
       if(dialog === trailer) video.pause();
-      if(lastFocus) lastFocus.focus({preventScroll:true});
+      if(lastFocus && (dialog === trailer || dialog === lightbox)) lastFocus.focus({preventScroll:true});
     });
   });
   const motionButton = $('#motion-toggle');
