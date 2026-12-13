@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://pejman712.github.io/CH_Install/"><strong>OPEN THE INTERACTIVE VISUAL ARCHIVE ↗</strong></a></p>
 
-<p align="center">Edition explorer · before / after slider · full-size artwork · 30-second trailer</p>
+<p align="center">9 videos · guided tour · edition comparisons · 96-card explorer · interactive artwork · Fasting rule lab</p>
 
 <p align="center"><a href="#the-first-version">The beginning</a> · <a href="#four-editions">The editions</a> · <a href="#the-art-evolved">Artwork</a> · <a href="#playtesting-changed-the-interface">Playtesting</a> · <a href="#noir-today">Noir today</a> · <a href="#download-and-play">Download</a></p>
 
