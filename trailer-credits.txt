@@ -1,0 +1,22 @@
+TRAILER SOURCE AND RIGHTS
+
+All game footage is captured from the current packaged Linux build using
+tools/trailer/capture.gd and an isolated save profile. Scripted positions
+exercise actual card commands, animations, and boss rules.
+
+The trailer uses existing game artwork: Sniper, Glitch, Armageddon, the
+main-menu logo and background, the opening comic, and native game interfaces.
+No generated replacement gameplay or fabricated feature/Steam claims.
+
+Music: AI Fight, Alexander Ehlers (tricksntraps), CC0-1.0.
+Source: https://opengameart.org/content/t-t-free-cyberpunk-pack-2
+Sound effects: Kenney Casino / Interface / Digital sounds, CC0-1.0.
+The game audio manifest records original sources, hashes, and license details:
+project/godot/resources/audio_manifest.json
+Additional low-frequency impacts are synthesized by tools/trailer/render.py.
+
+Typography uses the existing Anton and DejaVu Sans Mono font assets.
+The original game logo is preserved as rendered by the game.
+
+Editorial crops, camera pushes, animated layouts, code-line accents, cuts and
+sound mixing are trailer-only. No gameplay or installer files are changed.
