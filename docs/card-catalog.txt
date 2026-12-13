@@ -1,0 +1,786 @@
+CHESS HALLUCINATION NOIR - COMPLETE CARD AND ARCANA LIST
+Checked against local game source: 11 December 2026
+74 playable cards: 7 piece cards, 47 action cards, 20 power cards.
+22 Arcana cards. Relics/hallucinogens are a separate system and are not included.
+
+READING THIS LIST
+Levels are 0, 1, 2, 3. Prices are base battle Ether (also called MONEY in older text), before applicable modifiers.
+The four level descriptions below are the exact catalog text. Rule notes identify observed differences and clarify behavior.
+SPAWN is an alternate use, not an additional effect applied with the normal action. A card used for SPAWN is exhausted.
+Summons normally require space in your half and must keep your kings safe; Assassin is an exception that summons in the enemy half.
+Power and piece-category card effects can normally be played only once per duel.
+This is a documentation snapshot; no game code or balance was changed.
+
+PIECE CARDS (7)
+================================================================
+
+Bishock [bishock]
+Base cost, L0 / L1 / L2 / L3: 3 / 3 / 3 / 3 Ether
+Target: your bishop
+Level 0: DESTROY this bishop and non-kings on its diagonals; 2 tiles range. No MONEY payout.
+Level 1: DESTROY this bishop and non-kings on its diagonals; 3 tiles range. No MONEY payout.
+Level 2: DESTROY this bishop and non-kings on its diagonals; 4 tiles range. No MONEY payout.
+Level 3: DESTROY this bishop and non-kings on its diagonals; unlimited range. No MONEY payout.
+Alternate SPAWN: 1 bishop.
+
+LongLiveTheKing [longlivetheking]
+Base cost, L0 / L1 / L2 / L3: 12 / 12 / 12 / 12 Ether
+Target: your king
+Level 0: MOVE king to a safe corner. SPAWN pawn guards, LIFE 1.
+Level 1: MOVE king to a safe corner. SPAWN knight guards, LIFE 1.
+Level 2: MOVE king to a safe corner. SPAWN pawn guards, LIFE 2.
+Level 3: MOVE king to a safe corner. SPAWN knight guards, LIFE 2.
+Alternate SPAWN: 1 king. Your kings: LIFE 2 max.
+Current-rule note: Moves to a randomly chosen available safe corner and adds guards on open neighboring squares. Summon mode adds one king and raises each of your kings to AT LEAST 2 hearts (not a maximum of 2).
+
+Pawntastic [pawntastic]
+Base cost, L0 / L1 / L2 / L3: 1 / 1 / 1 / 1 Ether
+Target: your pawn
+Level 0: MOVE pawn 1–4 forward.
+Level 1: MOVE pawn 1–5 forward.
+Level 2: MOVE pawn 1–6 forward.
+Level 3: MOVE pawn 1–7 forward. Gain 1 LIFE.
+Alternate SPAWN: 1 pawn.
+
+Queentum [queentum]
+Base cost, L0 / L1 / L2 / L3: 9 / 9 / 9 / 9 Ether
+Target: your queen
+Level 0: MOVE queen to any legal tile.
+Level 1: MOVE queen to any legal tile. 50% to DESTROY adjacent non-kings, both sides.
+Level 2: MOVE queen to any legal tile. 75% to DESTROY adjacent non-kings, both sides.
+Level 3: MOVE queen to any legal tile. 100% to DESTROY adjacent non-kings, both sides.
+Alternate SPAWN: 1 queen.
+
+Rookdemon [rookdemon]
+Base cost, L0 / L1 / L2 / L3: 5 / 5 / 5 / 5 Ether
+Target: your rook
+Level 0: MOVE rook: FIRE trail for 1 move(s).
+Level 1: MOVE rook: FIRE trail for 2 move(s).
+Level 2: MOVE rook: FIRE trail for 4 move(s).
+Level 3: MOVE rook: FIRE trail for 6 move(s).
+Alternate SPAWN: 1 rook.
+
+Sniper [sniper]
+Base cost, L0 / L1 / L2 / L3: 15 / 15 / 15 / 15 Ether
+Target: your bishop
+Level 0: The bishop will come back when you need it the most.
+Level 1: The bishop will come back when you need it the most.
+Level 2: The bishop will come back when you need it the most.
+Level 3: The bishop will come back when you need it the most.
+Alternate SPAWN: None.
+Current-rule note: Reserves your actual bishop off-board for one intervention: remove a checking attacker to avert mate; intercept an enemy hit aimed at your king, queen or Glitch; or return to cover the enemy king's sole escape and produce actual mate. Card damage without an attacker can instead be absorbed by the bishop on an available neighboring square. Only legal, king-safe interventions trigger; shown in slow motion. No summon alternative.
+
+Windknight [windknight]
+Base cost, L0 / L1 / L2 / L3: 3 / 3 / 3 / 3 Ether
+Target: your knight
+Level 0: MOVE knight 1 times this turn.
+Level 1: MOVE knight 2 times this turn.
+Level 2: MOVE knight 3 times this turn.
+Level 3: MOVE knight 4 times this turn.
+Alternate SPAWN: 1 knight. MONEY +2 max; refund below cost.
+
+ACTION CARDS (47)
+================================================================
+
+Armageddon [armageddon]
+Base cost, L0 / L1 / L2 / L3: 30 / 24 / 18 / 12 Ether
+Level 0: DESTROY 3×3. Leave FIRE.
+Level 1: DESTROY 3×3. Leave FIRE.
+Level 2: DESTROY 3×3. Leave FIRE.
+Level 3: DESTROY 3×3. Leave FIRE.
+Alternate SPAWN: 1 rook, LIFE 2. Adjacent FIRE through next turn.
+Current-rule note: The implemented blast destroys non-kings in the 3x3 area, including allies, and leaves fire. Kings are excluded from direct blast destruction.
+
+Assassin [assassin]
+Base cost, L0 / L1 / L2 / L3: 15 / 12 / 9 / 6 Ether
+Level 0: DESTROY random enemy on its back row.
+Level 1: DESTROY random enemy on its back row.
+Level 2: DESTROY random enemy on its back row.
+Level 3: DESTROY random enemy on its back row.
+Alternate SPAWN: 1 knight in enemy half. EXPIRE after capture or 2 turns.
+
+Authority [authority]
+Base cost, L0 / L1 / L2 / L3: 30 / 30 / 30 / 30 Ether
+Level 0: Add 50 percentage points to every Arcana for your next round. Capped at 100%.
+Level 1: Add 70 percentage points to every Arcana for your next round. Capped at 100%.
+Level 2: Add 100 percentage points to every Arcana for your next round. Capped at 100%.
+Level 3: Add 70 percentage points to every Arcana for your next two rounds. Capped at 100%.
+Alternate SPAWN: None.
+
+Autonomy [autonomy]
+Base cost, L0 / L1 / L2 / L3: 28 / 23 / 17 / 12 Ether
+Target: your non-king piece
+Level 0: One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.
+Level 1: One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.
+Level 2: One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.
+Level 3: One ally moves automatically at the start of your turns, without spending a move. One autonomous piece per army.
+Alternate SPAWN: One ordinary knight.
+
+Calm [calm]
+Base cost, L0 / L1 / L2 / L3: 40 / 35 / 30 / 25 Ether
+Level 0: Destroy all non-king pieces on both sides.
+Level 1: Destroy all non-king pieces on both sides.
+Level 2: Destroy all non-king pieces on both sides.
+Level 3: Destroy all non-king pieces on both sides.
+Alternate SPAWN: None.
+
+Capitalism [capitalism]
+Base cost, L0 / L1 / L2 / L3: 200 / 170 / 150 / 120 Ether
+Level 0: Win instantly.
+Level 1: Win instantly.
+Level 2: Win instantly.
+Level 3: Win instantly.
+Alternate SPAWN: 1 queen + 2 rooks + 2 bishops + 2 knights. LIFE 2.
+Current-rule note: Current base prices are 200 / 170 / 150 / 120 Ether, not the 100 quoted in the old general description. Ordinary discounts do not apply. Encounters explicitly prohibiting instant-win cards reject this action.
+
+CHARGGEE [charggee]
+Base cost, L0 / L1 / L2 / L3: 14 / 14 / 14 / 14 Ether
+Target: your rook
+Level 0: Rook captures: DESTROY non-kings in a plus, range 1. This turn.
+Level 1: Rook captures: DESTROY non-kings in a plus, range 1. This turn. FIRE for 1 full round(s).
+Level 2: Rook captures: DESTROY non-kings in a plus, range 1. This turn. FIRE for 2 full round(s).
+Level 3: Rook captures: DESTROY non-kings in a plus, range 2. This turn.
+Alternate SPAWN: 1 rook. FREE MOVE once; no capture. This turn.
+Current-rule note: The implemented action destroys non-kings in a plus on the rook's captures this turn. Range is 1 / 1 / 1 / 2. Contrary to the Level 1 and 2 tooltip, this action currently does not add fire.
+
+Chrisma [chrisma]
+Base cost, L0 / L1 / L2 / L3: 15 / 12 / 9 / 6 Ether
+Level 0: CONVERT enemies next to your king.
+Level 1: CONVERT enemies next to your king.
+Level 2: CONVERT enemies next to your king.
+Level 3: CONVERT enemies next to your king.
+Alternate SPAWN: 1 bishop. CONVERT adjacent pawn after enemy turn if still near.
+Current-rule note: Converts adjacent enemy non-kings to your side and pays their piece values. Enemy kings are excluded.
+
+Claustrophobic [claustrophobic]
+Base cost, L0 / L1 / L2 / L3: 40 / 32 / 24 / 16 Ether
+Level 0: SPAWN mirrored random armies for both sides.
+Level 1: SPAWN mirrored random armies for both sides.
+Level 2: SPAWN mirrored random armies for both sides.
+Level 3: SPAWN mirrored random armies for both sides.
+Alternate SPAWN: 8 pawns. Hollow 3×3 ring.
+
+Clones [clones]
+Base cost, L0 / L1 / L2 / L3: 60 / 48 / 36 / 24 Ether
+Target: your non-king, non-queen piece
+Level 0: DESTROY non-king/queen. SPAWN copies on its legal moves.
+Level 1: DESTROY non-king/queen. SPAWN copies on its legal moves.
+Level 2: DESTROY non-king/queen. SPAWN copies on its legal moves.
+Level 3: DESTROY non-king/queen. SPAWN copies on its legal moves.
+Alternate SPAWN: 6 copies of nearest allied knight/bishop/rook.
+Current-rule note: Choose your own non-king, non-queen piece. The action removes it and makes copies at its legal destinations. Spawn mode copies a nearby allied knight, bishop or rook six times.
+
+Communism [communism]
+Base cost, L0 / L1 / L2 / L3: 20 / 16 / 12 / 8 Ether
+Level 0: Split MONEY equally between players.
+Level 1: Split MONEY equally between players.
+Level 2: Split MONEY equally between players.
+Level 3: Split MONEY equally between players.
+Alternate SPAWN: 4 friendly + 4 mirrored enemy pawns.
+
+Confidence [confidence]
+Base cost, L0 / L1 / L2 / L3: 22 / 18 / 14 / 9 Ether
+Target: your queen
+Level 0: UPGRADE all adjacent pieces, both sides.
+Level 1: UPGRADE all adjacent pieces, both sides.
+Level 2: UPGRADE all adjacent pieces, both sides.
+Level 3: UPGRADE all adjacent pieces, both sides.
+Alternate SPAWN: 1 queen + up to 3 pawns. Next turn end: LIFE 2 max.
+Current-rule note: Adjacent pieces of either side upgrade pawn -> knight -> bishop -> rook -> queen. Summoned pieces mature to AT LEAST 2 hearts at the end of your next turn.
+
+Copy [copy]
+Base cost, L0 / L1 / L2 / L3: 40 / 35 / 30 / 25 Ether
+Level 0: Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.
+Level 1: Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.
+Level 2: Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.
+Level 3: Destroy enemy non-kings in your half, then replace your non-kings there with a mirrored copy of the remaining enemy formation. Keep your king; copied enemy kings become queens.
+Alternate SPAWN: None.
+
+Earthquake [earthquake]
+Base cost, L0 / L1 / L2 / L3: 25 / 20 / 15 / 10 Ether
+Level 0: MOVE all pieces 1 row home. Collisions DESTROY.
+Level 1: MOVE all pieces 1 row home. Collisions DESTROY.
+Level 2: MOVE all pieces 1 row home. Collisions DESTROY.
+Level 3: MOVE all pieces 1 row home. Collisions DESTROY.
+Alternate SPAWN: 2 rooks. Block tile between them through next turn.
+Current-rule note: Moves non-kings one row toward their own home side; occupied non-king destinations are destroyed. Kings are not moved by the action.
+
+Encore [encore]
+Base cost, L0 / L1 / L2 / L3: 10 / 8 / 6 / 4 Ether
+Level 0: Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.
+Level 1: Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.
+Level 2: Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.
+Level 3: Repeat your last eligible instant action for half its price, plus this card cost. Cannot repeat copying or choice cards.
+Alternate SPAWN: One ordinary knight.
+
+Extra Life [extralife]
+Base cost, L0 / L1 / L2 / L3: 30 / 24 / 18 / 12 Ether
+Level 0: Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.
+Level 1: Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.
+Level 2: Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.
+Level 3: Your pieces, including kings, gain +1 LIFE. Each piece benefits from this card once per duel.
+Alternate SPAWN: One ordinary pawn.
+
+Eye for an Eye [eyeforaneye]
+Base cost, L0 / L1 / L2 / L3: 50 / 50 / 50 / 50 Ether
+Target: your non-king piece
+Level 0: Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.
+Level 1: Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.
+Level 2: Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.
+Level 3: Pay 50 money. Sacrifice any number of your non-king pieces and destroy the same number of enemy non-king pieces, regardless of hearts.
+Alternate SPAWN: None.
+Current-rule note: Select your sacrifices, choose an equal number of enemy non-kings, then confirm. All removals and the 50 payment happen together; cancelling spends nothing. Cannot leave your king exposed. Hearts do not prevent destruction.
+
+For the King! [fortheking]
+Base cost, L0 / L1 / L2 / L3: 45 / 36 / 27 / 18 Ether
+Level 0: Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.
+Level 1: Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.
+Level 2: Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.
+Level 3: Each of your current non-king pieces may MOVE once for free. Choose their moves; newly spawned pieces cannot join.
+Alternate SPAWN: One ordinary rook.
+
+Forkmaster [forkmaster]
+Base cost, L0 / L1 / L2 / L3: 16 / 13 / 10 / 7 Ether
+Target: your knight
+Level 0: DESTROY non-kings a knight attacks.
+Level 1: DESTROY non-kings a knight attacks.
+Level 2: DESTROY non-kings a knight attacks.
+Level 3: DESTROY non-kings a knight attacks.
+Alternate SPAWN: 2 knights. Random empty tiles.
+Current-rule note: The action destroys non-king, non-giant pieces on the selected knight's attack squares, including friendly pieces.
+
+Gambit [gambit]
+Base cost, L0 / L1 / L2 / L3: 10 / 8 / 6 / 4 Ether
+Target: your non-king piece
+Level 0: DESTROY chosen allies. MONEY: double their value.
+Level 1: DESTROY chosen allies. MONEY: double their value.
+Level 2: DESTROY chosen allies. MONEY: double their value.
+Level 3: DESTROY chosen allies. MONEY: double their value.
+Alternate SPAWN: 1 knight, LIFE 2. Next turn: pay 5 MONEY or EXPIRE.
+
+Gigantify [gigantify]
+Base cost, L0 / L1 / L2 / L3: 40 / 32 / 24 / 16 Ether
+Target: your non-king, non-queen piece
+Level 0: Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.
+Level 1: Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.
+Level 2: Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.
+Level 3: Non-king/queen becomes 2×2 giant. LIFE 4. Crush on MOVE.
+Alternate SPAWN: 1 giant rook, 2×2. LIFE 4.
+Current-rule note: The action cannot target a king, queen or ordinary player Glitch. The enlarged footprint can crush pieces immediately as well as during movement.
+
+Glitch [glitch]
+Base cost, L0 / L1 / L2 / L3: 30 / 24 / 18 / 12 Ether
+Target: your non-king piece
+Level 0: CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.
+Level 1: CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.
+Level 2: CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.
+Level 3: CONVERT one non-king ally into Glitch. TELEPORT to any empty or enemy non-king tile; each capture triggers a random power. 50% to destroy its captor and survive. No remote check.
+Alternate SPAWN: One Glitch, LIFE 1. Teleport; random capture power; 50% capture reversal.
+Current-rule note: The card converts an ally into Glitch; it is distinct from the Glitch story objectives. Captures randomly trigger Pawboon, Bishock, Forkmaster, CHARGGEE, ExtraBlood or Hydra effects. It threatens adjacent kings, not kings at teleport distance.
+
+Gravity Storm [gravitystorm]
+Base cost, L0 / L1 / L2 / L3: 30 / 24 / 18 / 12 Ether
+Level 0: MOVE all pieces toward target until blocked.
+Level 1: MOVE all pieces toward target until blocked.
+Level 2: MOVE all pieces toward target until blocked.
+Level 3: MOVE all pieces toward target until blocked.
+Alternate SPAWN: 1 rook, LIFE 3. Pull nearby non-kings 1 tile.
+Current-rule note: Destroys a non-king occupying the chosen center, then pulls pieces toward that center until blocked. A king cannot be chosen as the center.
+
+Hot Potato [hotpotato]
+Base cost, L0 / L1 / L2 / L3: 15 / 12 / 9 / 6 Ether
+Level 0: Random enemy: 2×2 bomb. 2 turns.
+Level 1: Random enemy: 2×2 bomb. 2 turns.
+Level 2: Random enemy: 2×2 bomb. 2 turns.
+Level 3: Random enemy: 2×2 bomb. 2 turns.
+Alternate SPAWN: 1 pawn. 2×2 bomb in 2 turns. Captor inherits fuse.
+
+Inheritance [inheritance]
+Base cost, L0 / L1 / L2 / L3: 12 / 10 / 8 / 5 Ether
+Target: your non-king piece
+Level 0: Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.
+Level 1: Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.
+Level 2: Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.
+Level 3: Mark an ally. On death its piece powers pass to your strongest compatible non-king ally. LIFE and Lovers do not transfer.
+Alternate SPAWN: One ordinary bishop.
+
+InZone [inzone]
+Base cost, L0 / L1 / L2 / L3: 30 / 24 / 18 / 12 Ether
+Target: your non-king, non-queen piece
+Level 0: Chain 5 captures. Then DESTROY attacker.
+Level 1: Chain 5 captures. Then DESTROY attacker.
+Level 2: Chain 5 captures. Then DESTROY attacker.
+Level 3: Chain 5 captures. Then DESTROY attacker.
+Alternate SPAWN: 1 rook. Chain 3 captures; pay 1 MOVE. EXPIRE this turn.
+
+Last Rites [lastrites]
+Base cost, L0 / L1 / L2 / L3: 35 / 28 / 21 / 14 Ether
+Target: your bishop
+Level 0: Only king + bishop? DESTROY diagonal tiles.
+Level 1: Only king + bishop? DESTROY diagonal tiles.
+Level 2: Only king + bishop? DESTROY diagonal tiles.
+Level 3: Only king + bishop? DESTROY diagonal tiles.
+Alternate SPAWN: 3 diagonal bishops. King alone? LIFE 2.
+
+Lovers [lovers]
+Base cost, L0 / L1 / L2 / L3: 22 / 18 / 14 / 9 Ether
+Target: one of your pieces
+Level 0: Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.
+Level 1: Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.
+Level 2: Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.
+Level 3: Choose two allies. Double their LIFE once. When either dies, the other dies. One bond per piece; kings may be linked.
+Alternate SPAWN: One ordinary bishop.
+
+Mirror Match [mirrormatch]
+Base cost, L0 / L1 / L2 / L3: 20 / 16 / 12 / 8 Ether
+Level 0: Copy enemy’s last card. FREE.
+Level 1: Copy enemy’s last card. FREE.
+Level 2: Copy enemy’s last card. FREE.
+Level 3: Copy enemy’s last card. FREE.
+Alternate SPAWN: Copy enemy’s last spawned type. Default: rook.
+Current-rule note: The copied effect has no net additional cost, but Mirror Match itself costs its listed price. Only eligible non-targeted cards can be repeated; copy/choice exclusions apply. The current implementation also requires enough money to temporarily pay the copied card before its refund.
+
+Necromancy [necromancy]
+Base cost, L0 / L1 / L2 / L3: 10 / 8 / 6 / 4 Ether
+Level 0: SPAWN random army worth half your MONEY.
+Level 1: SPAWN random army worth half your MONEY.
+Level 2: SPAWN random army worth half your MONEY.
+Level 3: SPAWN random army worth half your MONEY.
+Alternate SPAWN: Revive last unused casualty. Max rook value. LIFE 1.
+Current-rule note: Action army budget is half your wallet BEFORE paying the card cost, rounded down. Summon revives the most recent non-king casualty, substituting a rook if its value exceeds a rook.
+
+Nope [nope]
+Base cost, L0 / L1 / L2 / L3: 20 / 16 / 12 / 8 Ether
+Level 0: Cancel enemy’s last card. In CHECK: DESTROY checker.
+Level 1: Cancel enemy’s last card. In CHECK: DESTROY checker.
+Level 2: Cancel enemy’s last card. In CHECK: DESTROY checker.
+Level 3: Cancel enemy’s last card. In CHECK: DESTROY checker.
+Alternate SPAWN: 1 pawn, LIFE 2. Block CHECK: +1 pawn.
+Current-rule note: In check, removes attacking non-king checkers; otherwise rewinds the opponent's last card effect.
+
+Not Today [nottoday]
+Base cost, L0 / L1 / L2 / L3: 35 / 28 / 21 / 14 Ether
+Level 0: In CHECK: DESTROY checkers. MOVE king to safety.
+Level 1: In CHECK: DESTROY checkers. MOVE king to safety.
+Level 2: In CHECK: DESTROY checkers. MOVE king to safety.
+Level 3: In CHECK: DESTROY checkers. MOVE king to safety.
+Alternate SPAWN: In CHECK: 1 blocking rook, LIFE 2. PROTECT through enemy turn.
+Current-rule note: Requires check. Removes non-king checkers and teleports the king to a safe available square.
+
+Pandora's Hand [pandorashand]
+Base cost, L0 / L1 / L2 / L3: 15 / 12 / 9 / 6 Ether
+Level 0: Replace hand with random cards. Play 1 FREE.
+Level 1: Replace hand with random cards. Play 1 FREE.
+Level 2: Replace hand with random cards. Play 1 FREE.
+Level 3: Replace hand with random cards. Play 1 FREE.
+Alternate SPAWN: 3 mystery pawns/knights/bishops. Total value ≤5.
+Current-rule note: Discards the remaining hand and draws the same number from the deck/discard cycle. Attempts one randomly chosen non-targeted card and refunds its cost if successful; an unaffordable or otherwise illegal action may not play.
+
+Patronage [patronage]
+Base cost, L0 / L1 / L2 / L3: 4 / 4 / 3 / 2 Ether
+Level 0: Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.
+Level 1: Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.
+Level 2: Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.
+Level 3: Your next two paid card plays this duel cost 5 less MONEY. Discounts do not stack.
+Alternate SPAWN: One ordinary queen.
+
+Pawboon [pawboon]
+Base cost, L0 / L1 / L2 / L3: 8 / 8 / 8 / 8 Ether
+Target: your pawn
+Level 0: DESTROY pawn + non-kings in 2×2.
+Level 1: DESTROY pawn + non-kings in 3×3.
+Level 2: DESTROY pawn + non-kings in 3×3. FIRE for 1 full round(s).
+Level 3: DESTROY pawn + non-kings in 3×3. FIRE for 2 full round(s).
+Alternate SPAWN: 1 pawn. LIFE 2.
+
+Phantom [phantom]
+Base cost, L0 / L1 / L2 / L3: 30 / 24 / 18 / 12 Ether
+Target: your non-king piece
+Level 0: SPAWN 2 adjacent copies. EXPIRE 4 turns.
+Level 1: SPAWN 2 adjacent copies. EXPIRE 4 turns.
+Level 2: SPAWN 2 adjacent copies. EXPIRE 4 turns.
+Level 3: SPAWN 2 adjacent copies. EXPIRE 4 turns.
+Alternate SPAWN: 3 GHOST bishops. EXPIRE 3 turns.
+Current-rule note: Action copies last four of their owner's turn endings. Summon creates three temporary ghost bishops; ghosts yield no capture money.
+
+Possession [possession]
+Base cost, L0 / L1 / L2 / L3: 25 / 20 / 15 / 10 Ether
+Level 0: Control the enemy’s next turn.
+Level 1: Control the enemy’s next turn.
+Level 2: Control the enemy’s next turn.
+Level 3: Control the enemy’s next turn.
+Alternate SPAWN: Copy nearest enemy non-king. EXPIRE 2 turns.
+
+Rehearsal [rehearsal]
+Base cost, L0 / L1 / L2 / L3: 8 / 7 / 5 / 4 Ether
+Level 0: Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.
+Level 1: Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.
+Level 2: Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.
+Level 3: Your next SPAWN this duel lets one newly spawned non-king piece MOVE immediately for free. Does not stack.
+Alternate SPAWN: One ordinary knight.
+
+Salvage [salvage]
+Base cost, L0 / L1 / L2 / L3: 12 / 10 / 8 / 5 Ether
+Level 0: Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.
+Level 1: Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.
+Level 2: Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.
+Level 3: Recover a card destroyed for SPAWN this duel. Each original spawned card can be recovered once.
+Alternate SPAWN: One ordinary rook.
+
+Shuffle Up [shuffleup]
+Base cost, L0 / L1 / L2 / L3: 35 / 28 / 21 / 14 Ether
+Level 0: MOVE all non-kings to random tiles.
+Level 1: MOVE all non-kings to random tiles.
+Level 2: MOVE all non-kings to random tiles.
+Level 3: MOVE all non-kings to random tiles.
+Alternate SPAWN: 1 knight + 1 bishop + 1 rook. Random formation.
+Current-rule note: Shuffles non-kings among their occupied squares, rather than all empty squares. Clears Rookdemon, Dramatic and bomb traits on the shuffled pieces.
+
+Sleight of Hand [sleightofhand]
+Base cost, L0 / L1 / L2 / L3: 6 / 5 / 4 / 3 Ether
+Level 0: DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.
+Level 1: DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.
+Level 2: DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.
+Level 3: DRAW 3, then select exactly 2 cards and confirm with Discard. These discards do not spend your normal discard allowance.
+Alternate SPAWN: One ordinary pawn.
+
+Solo [solo]
+Base cost, L0 / L1 / L2 / L3: 20 / 16 / 12 / 8 Ether
+Level 0: Only your king remains? Win instantly.
+Level 1: Only your king remains? Win instantly.
+Level 2: Only your king remains? Win instantly.
+Level 3: Only your king remains? Win instantly.
+Alternate SPAWN: 1 queen. LIFE 2; king alone: LIFE 4.
+Current-rule note: Requires only your king to remain. Encounters explicitly prohibiting instant-win cards reject this action.
+
+Switchero [switchero]
+Base cost, L0 / L1 / L2 / L3: 20 / 16 / 12 / 8 Ether
+Level 0: CONVERT every piece to the opposite side.
+Level 1: CONVERT every piece to the opposite side.
+Level 2: CONVERT every piece to the opposite side.
+Level 3: CONVERT every piece to the opposite side.
+Alternate SPAWN: 1 rook + mirrored enemy pawn. CONVERT after enemy turn.
+Current-rule note: Swaps ownership of every piece and mirrors the board positions.
+
+The Prophecy [prophecy]
+Base cost, L0 / L1 / L2 / L3: 55 / 44 / 33 / 22 Ether
+Level 0: UPGRADE all your pawns to queens.
+Level 1: UPGRADE all your pawns to queens.
+Level 2: UPGRADE all your pawns to queens.
+Level 3: UPGRADE all your pawns to queens.
+Alternate SPAWN: 3 pawns. After 2 turns: queens, LIFE 2.
+
+TimeTraveler [timetraveler]
+Base cost, L0 / L1 / L2 / L3: 20 / 16 / 12 / 8 Ether
+Level 0: Rewind board 3 turns.
+Level 1: Rewind board 3 turns.
+Level 2: Rewind board 3 turns.
+Level 3: Rewind board 3 turns.
+Alternate SPAWN: 1 knight. Captured within 2 turns? Return once at birth tile.
+Current-rule note: Rewinds three recorded actions; the card text calls these three turns. These are action-history steps, not necessarily three complete turns.
+
+Yin and Yang [yinandyang]
+Base cost, L0 / L1 / L2 / L3: 32 / 26 / 20 / 13 Ether
+Level 0: 50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.
+Level 1: 50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.
+Level 2: 50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.
+Level 3: 50% WHITE tiles, 50% BLACK tiles: strike every piece on that color, including kings. Extra LIFE absorbs the strike.
+Alternate SPAWN: One ordinary bishop.
+
+Zoom [zoom]
+Base cost, L0 / L1 / L2 / L3: 30 / 30 / 30 / 30 Ether
+Level 0: Stop time for 3 seconds. Make unlimited legal moves while the enemy and animations freeze.
+Level 1: Stop time for 3.5 seconds. Make unlimited legal moves while the enemy and animations freeze.
+Level 2: Stop time for 4 seconds. Make unlimited legal moves while the enemy and animations freeze.
+Level 3: Stop time for 4.5 seconds. Make unlimited legal moves while the enemy and animations freeze.
+Alternate SPAWN: None.
+
+POWER CARDS (20)
+================================================================
+
+AbsProtection [absoluteprotection]
+Base cost, L0 / L1 / L2 / L3: 20 / 20 / 20 / 20 Ether
+Level 0: PROTECT your pieces for 1 enemy turns.
+Level 1: PROTECT your pieces for 2 enemy turns.
+Level 2: PROTECT your pieces for 3 enemy turns.
+Level 3: PROTECT your pieces for 4 enemy turns.
+Alternate SPAWN: None.
+
+Blind Protection [blindprotection]
+Base cost, L0 / L1 / L2 / L3: 15 / 15 / 15 / 15 Ether
+Level 0: Turn end: 25% to PROTECT one random ally.
+Level 1: Turn end: PROTECT up to 1 random allies.
+Level 2: Turn end: PROTECT up to 2 random allies.
+Level 3: Turn end: PROTECT up to 3 random allies.
+Alternate SPAWN: None.
+
+Chill [chill]
+Base cost, L0 / L1 / L2 / L3: 0 / 0 / 0 / 0 Ether
+Target: your king
+Level 0: Skip moving 0 times.
+Level 1: Skip moving 3 times.
+Level 2: Skip moving 6 times.
+Level 3: Skip moving 9 times.
+Alternate SPAWN: None.
+Current-rule note: Allows ending a turn without moving; it does not force the player to skip movement. Provides 0 / 3 / 6 / 9 such passes by level.
+
+Despair [despair]
+Base cost, L0 / L1 / L2 / L3: 30 / 30 / 30 / 30 Ether
+Target: your queen
+Level 0: Each queen: 0% instant-win chance per round (50% total cap).
+Level 1: Each queen: 1% instant-win chance per round (50% total cap).
+Level 2: Each queen: 2% instant-win chance per round (50% total cap).
+Level 3: Each queen: 3% instant-win chance per round (50% total cap).
+Alternate SPAWN: None.
+Current-rule note: Rolls immediately on activation and again at your turn starts. Base chance is queen count multiplied by 0 / 1 / 2 / 3 percent, capped at 50 percent total.
+
+Dominance [dominance]
+Base cost, L0 / L1 / L2 / L3: 15 / 15 / 15 / 15 Ether
+Level 0: Checks at the end of your turn give +3 extra Ether.
+Level 1: Checks at the end of your turn give +4 extra Ether.
+Level 2: Checks at the end of your turn give +5 extra Ether.
+Level 3: Checks at the end of your turn give +6 extra Ether.
+Alternate SPAWN: None.
+
+ExtraBlood [extrablood]
+Base cost, L0 / L1 / L2 / L3: 15 / 15 / 15 / 15 Ether
+Level 0: Capture MONEY ×2.
+Level 1: Capture MONEY ×2.5.
+Level 2: Capture MONEY ×3.
+Level 3: Capture MONEY ×4.
+Alternate SPAWN: None.
+
+Faithfull [faithfull]
+Base cost, L0 / L1 / L2 / L3: 18 / 18 / 18 / 18 Ether
+Target: your bishop
+Level 0: No bishop for 3 rounds? SPAWN up to 0 bishops.
+Level 1: No bishop for 3 rounds? SPAWN up to 1 bishops.
+Level 2: No bishop for 3 rounds? SPAWN up to 2 bishops.
+Level 3: No bishop for 3 rounds? SPAWN up to 3 bishops.
+Alternate SPAWN: None.
+Current-rule note: Level 0 currently creates zero bishops. Levels 1-3 create up to 1 / 2 / 3 after three friendly turn starts without a bishop.
+
+Fasting [fasting]
+Base cost, L0 / L1 / L2 / L3: 20 / 20 / 20 / 20 Ether
+Level 0: End of your turn: gain 1 × unused army capacity in money. Capacity minus current army power; rounded down.
+Level 1: End of your turn: gain 1.2 × unused army capacity in money. Capacity minus current army power; rounded down.
+Level 2: End of your turn: gain 1.5 × unused army capacity in money. Capacity minus current army power; rounded down.
+Level 3: End of your turn: gain 2 × unused army capacity in money. Capacity minus current army power; rounded down.
+Alternate SPAWN: None.
+Current-rule note: Uses max(0, capacity limit minus current on-board army power), multiplied by the tier multiplier and rounded down. At 10 power out of 20 capacity, tier 3 pays 20.
+
+Hydra [hydra]
+Base cost, L0 / L1 / L2 / L3: 32 / 32 / 32 / 32 Ether
+Level 0: Ally captured: SPAWN up to 2 nearby pawns.
+Level 1: Ally captured: SPAWN up to 3 nearby pawns.
+Level 2: Ally captured: SPAWN up to 4 nearby pawns.
+Level 3: Ally captured: SPAWN up to 5 nearby pawns.
+Alternate SPAWN: None.
+Current-rule note: Triggers on a friendly capture, not every destruction method. Pawns need nearby empty tiles.
+
+I Feel Safe [ifeelsafe]
+Base cost, L0 / L1 / L2 / L3: 15 / 15 / 15 / 15 Ether
+Level 0: Turn end: MONEY +0 per king neighbor.
+Level 1: Turn end: MONEY +3 per king neighbor.
+Level 2: Turn end: MONEY +6 per king neighbor.
+Level 3: Turn end: MONEY +9 per king neighbor.
+Alternate SPAWN: None.
+Current-rule note: IMPLEMENTED PAYOUT is 3 / 3 / 6 / 9 per friendly piece adjacent to your king at Levels 0 / 1 / 2 / 3. The Level 0 tooltip incorrectly says 0. Enemy neighbors do not pay.
+
+I Guess [iguess]
+Base cost, L0 / L1 / L2 / L3: 50 / 50 / 50 / 50 Ether
+Level 0: MOVE +2 each turn.
+Level 1: MOVE +3 each turn.
+Level 2: MOVE +4 each turn.
+Level 3: MOVE +5 each turn.
+Alternate SPAWN: None.
+
+Insurance [insurance]
+Base cost, L0 / L1 / L2 / L3: 15 / 15 / 15 / 15 Ether
+Level 0: First loss each turn: MONEY ×2 victim value.
+Level 1: First loss each turn: MONEY ×2.5 victim value.
+Level 2: First loss each turn: MONEY ×3 victim value.
+Level 3: First loss each turn: MONEY ×4 victim value.
+Alternate SPAWN: None.
+Current-rule note: Pays when the first friendly piece is captured, once per turn; not every destruction method is a capture. Fractional payouts are rounded down.
+
+Majestic [majestic]
+Base cost, L0 / L1 / L2 / L3: 18 / 18 / 18 / 18 Ether
+Target: your knight
+Level 0: Each marked knight: 20% death-revenge chance per round.
+Level 1: Each marked knight: 30% death-revenge chance per round.
+Level 2: Each marked knight: 50% death-revenge chance per round.
+Level 3: Each marked knight: 70% death-revenge chance per round.
+Alternate SPAWN: None.
+
+Plague [plague]
+Base cost, L0 / L1 / L2 / L3: 60 / 60 / 60 / 60 Ether
+Level 0: Each turn: 25% to DESTROY one random enemy.
+Level 1: Each turn: DESTROY up to 1 random enemies.
+Level 2: Each turn: DESTROY up to 2 random enemies.
+Level 3: Each turn: DESTROY up to 3 random enemies.
+Alternate SPAWN: None.
+Current-rule note: Targets enemy non-kings, and is blocked by enemy Absolute Protection.
+
+Propaganda [propaganda]
+Base cost, L0 / L1 / L2 / L3: 30 / 30 / 30 / 30 Ether
+Level 0: Each turn: 25% to CONVERT an enemy.
+Level 1: Each turn: 50% to CONVERT an enemy.
+Level 2: Each turn: 75% to CONVERT an enemy.
+Level 3: Each turn: 95% to CONVERT an enemy.
+Alternate SPAWN: None.
+Current-rule note: Converts one random enemy non-king when it triggers.
+
+Royalty [royalty]
+Base cost, L0 / L1 / L2 / L3: 14 / 12 / 12 / 12 Ether
+Target: your pawn
+Level 0: 1 pawn(s) MOVE and capture like kings.
+Level 1: 1 pawn(s) MOVE and capture like kings.
+Level 2: 2 pawn(s) MOVE and capture like kings.
+Level 3: 3 pawn(s) MOVE and capture like kings.
+Alternate SPAWN: None.
+
+Stronghold [stronghold]
+Base cost, L0 / L1 / L2 / L3: 18 / 18 / 18 / 18 Ether
+Target: your rook
+Level 0: Each marked rook: 20% PROTECT chance per round.
+Level 1: Each marked rook: 30% PROTECT chance per round.
+Level 2: Each marked rook: 40% PROTECT chance per round.
+Level 3: Each marked rook: 50% PROTECT chance per round.
+Alternate SPAWN: None.
+Current-rule note: Implemented protection chances match the tier text: 20 / 30 / 40 / 50 percent, not the old general description's 10 percent. Marks your current rooks.
+
+TheDramatic [thedramatic]
+Base cost, L0 / L1 / L2 / L3: 20 / 16 / 12 / 8 Ether
+Target: one of your pieces
+Level 0: When captured: DESTROY captor.
+Level 1: When captured: DESTROY captor.
+Level 2: When captured: DESTROY captor.
+Level 3: When captured: DESTROY captor.
+Alternate SPAWN: None.
+
+Traveler [traveler]
+Base cost, L0 / L1 / L2 / L3: 15 / 12 / 9 / 6 Ether
+Level 0: Double tile-travel MONEY. Lasts this battle.
+Level 1: Double tile-travel MONEY. Lasts this battle.
+Level 2: Double tile-travel MONEY. Lasts this battle.
+Level 3: Double tile-travel MONEY. Lasts this battle.
+Alternate SPAWN: None.
+
+Zeus Says Hi [zeussayshi]
+Base cost, L0 / L1 / L2 / L3: 40 / 32 / 32 / 32 Ether
+Level 0: Each turn: 1 random lightning strikes. Kings can die.
+Level 1: Each turn: 1 random lightning strikes. Kings can die.
+Level 2: Each turn: 2 random lightning strikes. Kings can die.
+Level 3: Each turn: 3 random lightning strikes. Kings can die.
+Alternate SPAWN: None.
+Current-rule note: Strikes random valid board tiles at the start of either player's turn; empty tiles can be hit and either side's king can be killed.
+
+ARCANA CARDS (22)
+================================================================
+
+Arcana are automatic campaign passives. Each eligible trigger rolls its activation chance.
+Base chance is 1%, plus 5 percentage points per acquired upgrade, capped at 100%. Relics, contracts and Authority can modify this.
+All effects below apply only when the Arcana triggers successfully.
+
+The Fool [fool]
+Trigger: AUTO SELECT
+Effect: Roll a Glitch in your army, within capacity. Uses the higher of these odds and your traveler odds.
+
+The Magician [magician]
+Trigger: AFTER YOU PLAY A CARD
+Effect: Refund the Ether spent playing or summoning a card.
+
+The High Priestess [high_priestess]
+Trigger: YOUR ROUND START
+Effect: Learn one random new Rift word for this run.
+
+The Empress [empress]
+Trigger: YOUR ROUND START
+Effect: Your queens strike every enemy they currently attack, without using a move. Protection and hearts still apply.
+
+The Emperor [emperor]
+Trigger: YOUR ROUND START
+Effect: Your king gains one extra heart.
+
+The Hierophant [hierophant]
+Trigger: YOUR ROUND START
+Effect: Your entire army gains Absolute Protection until your next turn.
+
+The Lovers [lovers]
+Trigger: AFTER YOUR PIECE MOVES
+Effect: The moved piece gains an extra heart.
+
+The Chariot [chariot]
+Trigger: YOUR ROUND START
+Effect: Gain one random playable card with one free use.
+Uses The Chariot activation percentage. The granted free use survives save/load and is consumed on play or summon. Knight movement no longer triggers this Arcana.
+
+Strength [strength]
+Trigger: AFTER YOUR PIECE MOVES
+Effect: Upgrade the moved piece: pawn → knight → bishop → rook → queen.
+
+The Hermit [hermit]
+Trigger: YOUR ROUND START
+Effect: Double your battle Ether.
+
+Wheel of Fortune [wheel_of_fortune]
+Trigger: YOUR ROUND START
+Effect: Immediately resolve a Fate action on up to four non-king pieces, from either army.
+Fate outcomes include destruction, +1 heart, upgrade, and downgrade. Existing blessed/cursed Fate alignment can change friendly outcomes.
+
+Justice [justice]
+Trigger: YOUR ROUND START · BEHIND IN MATERIAL
+Effect: Gain 5 Ether and give your weakest non-king piece one heart.
+
+The Hanged Man [hanged_man]
+Trigger: YOUR ROUND START · PAWN AVAILABLE
+Effect: Sacrifice one random pawn for two extra moves this turn.
+
+Death [death]
+Trigger: YOUR ROUND START
+Effect: One random unprotected enemy non-king piece dies.
+
+Temperance [temperance]
+Trigger: YOUR ROUND START
+Effect: Gain 20 battle Ether.
+
+The Devil [devil]
+Trigger: YOUR ROUND START
+Effect: Turn two random enemy non-king pieces gold. Each pays +15 Ether when you capture it.
+
+The Tower [tower]
+Trigger: WHEN YOUR KING ENTERS CHECK
+Effect: Fill safe, empty tiles around your king with temporary rooks for one round.
+
+The Star [star]
+Trigger: YOUR ROUND START
+Effect: Return one random discarded card to your hand.
+
+The Moon [moon]
+Trigger: YOUR ROUND START
+Effect: Shroud one random ally in protection until your next turn.
+
+The Sun [sun]
+Trigger: YOUR ROUND START
+Effect: Draw two cards and gain 5 Ether.
+
+Judgement [judgement]
+Trigger: YOUR ROUND START
+Effect: Revive one fallen non-king piece on an empty home tile with one heart.
+
+The World [world]
+Trigger: YOUR ROUND START
+Effect: Gain one extra move this turn and draw one card.
+
+SOURCES
+project/godot/resources/content.json
+project/godot/resources/cards/*.tres
+project/godot/scripts/rules/card_rules.gd
+project/godot/scripts/rules/battle_state.gd
+project/godot/scripts/rules/summon_rules.gd
+project/godot/scripts/rules/expansion_rules.gd
+project/godot/scripts/rules/sniper_rules.gd
+project/godot/scripts/rules/glitch_rules.gd
+project/godot/scripts/rules/arcana_rules.gd
+project/godot/scripts/rules/arena_rules.gd
